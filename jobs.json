@@ -1,9 +1,149 @@
 {
- "generated_at": "2026-12-12T04:56:09.377286+00:00",
- "new_this_run": 84,
- "count": 265,
+ "generated_at": "2026-12-13T05:22:31.690770+00:00",
+ "new_this_run": 64,
+ "count": 264,
  "errors": [],
  "jobs": [
+  {
+   "site": "linkedin",
+   "title": "Sales Marketing Manager",
+   "company": "Circuits Trading Contracting & Services WLL",
+   "location": "Doha, Qatar",
+   "country": "Qatar",
+   "city": "Doha",
+   "date_posted": "2026-12-13",
+   "job_url": "https://www.linkedin.com/jobs/view/4501727953",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.680537+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Category Buyer",
+   "company": "Genetic Callnet Consultancy Pvt Ltd.",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-12",
+   "job_url": "https://www.linkedin.com/jobs/view/4501703765",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.666305+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Trade Marketing",
+   "company": "Genetic Callnet Consultancy Pvt Ltd.",
+   "location": "Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-12",
+   "job_url": "https://www.linkedin.com/jobs/view/4501715275",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.672676+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Marketing Manager_Health Portfolio",
+   "company": "Event Marketer",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-12",
+   "job_url": "https://www.linkedin.com/jobs/view/4501744314",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.672664+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Marketing Manager",
+   "company": "Al Farabi Medical Group",
+   "location": "Riyadh, Riyadh, Saudi Arabia",
+   "country": "KSA",
+   "city": "Riyadh",
+   "date_posted": "2026-12-12",
+   "job_url": "https://www.linkedin.com/jobs/view/4501717581",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.679029+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Regional Marketing Manager",
+   "company": "Koch",
+   "location": "Dammam, Eastern, Saudi Arabia",
+   "country": "KSA",
+   "city": "Dammam",
+   "date_posted": "2026-12-12",
+   "job_url": "https://www.linkedin.com/jobs/view/4483069524",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.679046+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Marketing Executive  - Le Café LPM - Al Khobar",
+   "company": "La Petite Maison (LPM)",
+   "location": "Al Khobar, Eastern, Saudi Arabia",
+   "country": "KSA",
+   "city": "Al Khobar",
+   "date_posted": "2026-12-12",
+   "job_url": "https://www.linkedin.com/jobs/view/4469151019",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.679768+00:00"
+  },
   {
    "site": "linkedin",
    "title": "Corporate Product Manager",
@@ -34,15 +174,15 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4499714066",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "**This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Product Manager – Social Trading based in Saudi Arabia.**\nThe Senior Product Manager will lead the growth and evolution of an innovative social trading product within the rapidly expanding Web3 and cryptocurrency ecosystem. Building on an already launched platform, you will take ownership of the product strategy, roadmap, and continuous improvement initiatives. Your primary focus will be driving user acquisition, engagement, retention, and trading volume through data-informed product decisions. You will monitor emerging crypto and DeFi trends, identify new market opportunities, and translate promising ideas into impactful product features. Working closely with engineering and cross-functional teams, you will oversee day-to-day product operations while ensuring consistent delivery and measurable results. This is an exciting opportunity to shape the future of social trading and potentially expand into additional innovative financial products within a global, remote-first environment.\n  \n  \n**Accountabilities**\nIn this role, you will own the ongoing development, performance, and strategic direction of the social trading product, ensuring sustainable growth and continuous innovation. Your main responsibilities will include:\n  \n  \n\n* Product Strategy and Roadmap Ownership:\n\n+ Develop and manage the complete product roadmap for social trading, from post-launch optimization to long-term growth and expansion.\n+ Define product priorities, establish clear objectives, and translate strategic goals into actionable initiatives.\n+ Drive continuous product iteration based on user feedback, market developments, and performance insights.\n+ Oversee day-to-day product operations and use product results to identify opportunities and determine future priorities.\n\n* Growth and Performance Optimization:\n\n+ Drive growth in new users and trading volume through effective acquisition, engagement, and retention strategies.\n+ Identify opportunities to increase returning users and strengthen long-term user activity.\n+ Monitor product performance and evaluate the effectiveness of features and initiatives against business objectives.\n+ Develop and implement strategies that improve the overall social trading experience and encourage sustained platform adoption.\n\n* Market Research and Product Innovation:\n\n+ Monitor cryptocurrency, DeFi, and broader Web3 market developments to identify emerging trends and opportunities.\n+ Evaluate new product concepts and features based on market demand, strategic relevance, and potential business impact.\n+ Generate innovative product ideas and transform promising opportunities into structured proposals and actionable plans.\n+ Maintain a strong understanding of competitive developments and evolving user expectations within the crypto ecosystem.\n\n* Cross-Functional Collaboration:\n\n+ Work closely with trading engineering teams to prioritize, develop, and launch product improvements.\n+ Coordinate product execution and ensure alignment between strategic objectives and technical delivery.\n+ Contribute to the development of additional products and initiatives as the broader product roadmap expands.\n+ Take ownership of product outcomes while remaining actively involved in execution and delivery.\n\n**Requirements**\nThe ideal candidate will bring extensive product management experience, a strong understanding of cryptocurrency markets, and a proven ability to scale products beyond their initial launch. The following qualifications and competencies are required:\n  \n  \n\n* At least 6 years of experience in product management, including senior-level product ownership responsibilities.\n* Demonstrated experience scaling an existing product after launch, with a strong focus on growth, engagement, and retention rather than exclusively building products from scratch.\n* Professional experience in decentralized finance (DeFi) or centralized cryptocurrency exchanges (CEX), with a solid understanding of on-chain activity.\n* Strong knowledge of the cryptocurrency and Web3 ecosystems, including emerging market trends and evolving industry dynamics.\n* Ability to independently develop comprehensive product strategies and roadmaps aligned with business objectives.\n* Proven ability to generate innovative product ideas and translate them into actionable development plans.\n* Strong understanding of user acquisition, retention, engagement, and trading volume growth strategies.\n* Excellent analytical, strategic thinking, and problem-solving skills.\n* Ability to work closely with engineering teams and manage product development in a fast-moving environment.\n* Strong ownership mentality, adaptability, and ability to balance strategic planning with hands-on execution.\n\n**Nice To Have**\n\n* Previous experience developing or managing social products or social trading platforms.\n* Established connections within cryptocurrency communities, including industry figures, influencers, and key ecosystem participants.\n* Strong familiarity with emerging social and community-driven trends in decentralized finance.\n\n**Benefits**\n\n* Competitive salary and benefits package.\n* Fully remote working arrangement with global employment opportunities.\n* Flexible working hours and location independence.\n* Excellent learning and professional development opportunities.\n* Opportunity to work within a leading global blockchain ecosystem.\n* Collaboration with diverse, highly skilled international professionals.\n* Exposure to challenging and innovative projects in the cryptocurrency and Web3 industries.\n* International working environment with a flat organizational structure.\n* Opportunities for career growth and expanded product ownership.\n* Ability to contribute directly to the development of innovative decentralized financial products.\n\n**Additional Employment Conditions**\n\n* Candidates must have valid authorization to work in the country where they are based.\n* This is a fully remote, globally distributed position.\n* Due to the high volume of applications, candidates who are not contacted within four weeks of applying should consider their application unsuccessful.\n\n**How Jobgether Works**\nWe use an\n**AI-powered matching process**\nto ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\n  \n  \nWe appreciate your interest and wish you the best!\n  \n  \nWhy Apply Through Jobgether?\n  \n  \n**Data Privacy Notice:**\nBy submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\n  \n  \nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.362831+00:00"
+   "job_level": "mid-senior level",
+   "company_industry": "Internet Marketplace Platforms",
+   "seen_at": "2026-12-13T05:22:31.678685+00:00"
   },
   {
    "site": "linkedin",
@@ -54,15 +194,15 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4492492051",
    "job_url_direct": null,
-   "description": "**Job Requisition ID:**\n183620\n  \n  \n**About Al-Futtaim**\nEstablished in the 1930s, Al-Futtaim is one of the most diversified and progressive privately held regional businesses, headquartered in Dubai. Operating across more than 20 countries, the Group spans automotive, financial services, real estate, retail and health. With more than 40,000 employees, Al-Futtaim represents over 200 of the world’s most recognised brands, including Toyota, Lexus, IKEA, ACE and Marks & Spencer. Driven by its purpose to enrich lives and elevate communities, Al-Futtaim focuses on digital innovation, AI, sustainable growth and strategic partnerships, creating long-term value for customers, communities and partners while building a responsible legacy for future generations.\n  \n  \nOverview of the role\n  \n  \nThe Marketing and Customer Experience Manager will lead the strategy across the Fashion business, driving brand awareness, customer acquisition, engagement, loyalty, and commercial performance across the GCC.\n  \n  \nThe role is responsible for delivering a consistent and engaging customer experience across stores, e-commerce, digital channels, campaigns, events, promotions, and other customer touchpoints. Customer insights, market trends, competitor activity, and performance data will be used to continuously strengthen the customer journey and overall brand experience.\n  \n  \nA key focus will be\n**new brand launches and market entry**\n, developing the marketing and customer strategy from pre-launch through activation and post-launch growth. The role will work closely with international brand partners, Retail Operations, Merchandising, Visual Merchandising, e-commerce, agencies, media, and mall partners to ensure successful execution.\n  \n  \nWhat you will do\n  \n  \nMarketing Strategy and Brand Management\n  \n  \n\n* Develop and execute integrated marketing plans across the Fashion business.\n* Ensure campaigns reflect individual brand positioning while responding to GCC market trends and customer needs.\n* Drive brand awareness, customer acquisition, engagement, and commercial growth.\n* Work closely with international brand teams to ensure local marketing remains aligned with global brand direction.\n* Monitor competitor activity and emerging fashion and customer trends.\n* Manage the annual Marketing and Customer Experience budget and ensure effective use of resources.\n\nNew Brand Launches and Market Entry\n  \n  \n\n* Lead the Marketing and Customer Experience strategy for new Fashion brand launches and market entry across relevant GCC markets.\n* Develop integrated launch plans covering brand positioning, customer acquisition, PR, digital, social media, events, partnerships, store activation, and customer engagement.\n* Translate international brand positioning into locally relevant launch strategies while protecting brand identity.\n* Partner with international brand principals, Retail Operations, Merchandising, Visual Merchandising, e-commerce, Commercial, and mall partners to ensure launch readiness.\n* Develop marketing programs supporting new-store openings, new-market entry, and brand relaunches.\n* Measure launch performance across brand awareness, customer acquisition, traffic, engagement, sales impact, and customer feedback.\n* Use post-launch insights to optimize future brand launches and growth plans.\n\nCustomer Experience and Journey\n  \n  \n\n* Lead continuous improvement of the customer journey across stores, e-commerce, and digital touchpoints.\n* Partner with Retail Operations and relevant teams to identify customer pain points and improvement opportunities.\n* Support consistent customer experience and service standards across stores and channels.\n* Translate customer feedback into practical actions that improve service, convenience, engagement, and overall experience.\n\nCustomer Insights, Loyalty and Engagement\n  \n  \n\n* Use customer feedback, available customer data, market trends, and competitor insights to understand customer behavior.\n* Identify opportunities to strengthen customer acquisition, engagement, loyalty, retention, and repeat purchase.\n* Develop customer engagement initiatives aligned with brand and commercial priorities.\n* Translate customer insights into clear marketing and commercial actions.\n\nCampaigns, Promotions, PR and Events\n  \n  \n\n* Lead seasonal campaigns, promotions, PR activities, events, partnerships, and brand activations.\n* Ensure activities are delivered on time, on brand, and within budget.\n* Coordinate with Retail Operations, Merchandising, Visual Merchandising, and relevant stakeholders to ensure strong execution.\n* Evaluate campaign performance, customer traffic, sales impact, media coverage, and promotional effectiveness.\n* Apply lessons learned to continuously improve future campaigns.\n\nDigital and Omnichannel Customer Experience\n  \n  \n\n* Ensure a consistent brand and customer experience across websites, e-commerce, email, SMS, social media, and other digital channels.\n* Work closely with e-commerce and digital teams to improve customer engagement, traffic, and conversion.\n* Ensure digital content reflects current brand, seasonal, product, launch, and promotional priorities.\n* Support a connected customer journey between physical stores and digital channels.\n* Monitor digital performance and identify opportunities for improvement.\n\nPartnerships and Stakeholder Management\n  \n  \n\n* Build strong relationships with international brand principals, Retail Operations, Merchandising, agencies, media partners, mall management, and internal stakeholders.\n* Identify partnerships, sponsorships, mall promotions, and customer engagement opportunities.\n* Evaluate opportunities based on brand relevance, customer impact, commercial value, and cost-effectiveness.\n* Maintain strong alignment with international brand partners on local marketing and launch priorities.\n* Coordinate stakeholders to ensure high-quality execution across campaigns, launches, events, and store openings.\n\nPerformance Measurement and Continuous Improvement\n  \n  \n\n* Monitor campaign, customer experience, digital, new brand launch, budget, and commercial performance.\n* Measure return on marketing investment and identify opportunities to improve effectiveness.\n* Prepare clear performance insights and recommendations for relevant stakeholders.\n* Translate customer and business insights into practical actions that strengthen customer experience, brand performance, and commercial results.\n\n**Required Skills To Be Successful**\n\n* Strong Marketing and Customer Experience capability.\n* Experience in new brand launches and market-entry strategies.\n* Strong understanding of fashion retail customer journeys and behavior.\n* Customer insight and data-driven decision-making.\n* Digital and omnichannel marketing experience.\n* Campaign, PR, event, launch, and project management.\n* Budget and performance management.\n* Strong international brand-partner, agency, media, and stakeholder management.\n* Strong analytical and commercial thinking.\n* Proficiency in Microsoft Excel and PowerPoint.\n* Strong communication, organization, and presentation skills.\n* Ability to translate customer insights into practical customer and commercial improvements.\n\nWhat equips you for the role\n  \n  \nMinimum Qualification and Knowledge\n  \n  \n**Education:**\nCollege or University graduate in Marketing, Business, Communications, or a related discipline.\n  \n  \n**Minimum Experience**\n\n* 5+ years of experience in Marketing, Customer Experience, Brand Management, or a related role within an international environment.\n* Experience within Fashion, Retail, Lifestyle, or another customer-focused consumer business.\n* Experience in new brand launches, market entry, new-store openings, or brand relaunches is highly advantageous.\n* Experience managing integrated marketing campaigns, seasonal promotions, PR, events, and customer engagement initiatives.\n* Experience working with Retail Operations, Merchandising, e-commerce, and international bra",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "not applicable",
-   "company_industry": "Retail",
-   "seen_at": "2026-12-12T04:56:09.356235+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.672749+00:00"
   },
   {
    "site": "linkedin",
@@ -74,15 +214,15 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4501096460",
    "job_url_direct": null,
-   "description": "**Role purpose**\n\nOwns how XPENG is seen across the region. You protect and build the brand voice and reputation in every market, and bring the brand to life through Content, PR, launches, events, partnerships and regional campaigns. You work with agencies and partners, and you guide the retail marketing managers who run activity in the markets.\n\n**Key accountabilities**\n\n•Brand standards: Ensure the XPENG corporate identity is followed by all internal teams and external partners in the region, across both digital and physical applications.\n\n•Regional campaigns: Steer the regional campaigns, in line with the annual marketing plan, in liaison with the creative and media agencies.\n\n•Briefs and plans: Develop creative briefs, timelines, action packs and media plans that cover all communication and creatives, in English and Arabic.\n\n•Annual media laydown: Develop the annual media laydown, including the digital plan agreed with the Digital and Data Insights Manager, based on the annual marketing plan and in liaison with the media agency and the marketing manager.\n\n•Research: Conduct regular research studies to build a solid understanding of brand resonance and the target market in the region.\n\n•Local plan review: Review local marketing plans, identify areas for improvement, derive individual action plans and monitor execution through the year.\n\n•Planning support: Guide distributors through the annual marketing plans, and support the retail marketing managers and country managers with annual marketing planning, for example by providing media, communication and customer information.\n\n•PR and reputation: Lead regional PR and media relations. Prepare spokespeople, manage press relationships and issues, and monitor reputation in each market.\n\n•Launch communications: Plan and deliver communications for product launches, and support and collaborate with the rest of the marketing and product team on launches and campaigns.\n\n•Events: Plan and deliver regional events, from brand nights and launches to motor shows. Brief agencies, approve run of show and report results.\n\n•Brand partnerships: Identify, negotiate and manage partnerships that fit the brand, and measure what each one returns.\n\n•Localisation: Adapt global content into Arabic for the retail managers, keeping tone and meaning right for each market.\n\n•Agency KPIs: Steer the KPIs of the creative, media, PR and events agencies to ensure media audit requirements and business objectives are met.\n\n•Reporting: Provide weekly, monthly and quarterly performance reports on the launch campaigns, the distributor campaigns, PR and events. Digital reporting sits with the Digital and Data Insights Manager.\n\nInteractions and negotiating mandate\n\n•Negotiate, convince, coach and support distributor and retail marketing teams in line with XPENG guidelines.\n\n•Liaise with the relevant global teams and safeguard that market-specific requirements are positioned.\n\n•Obtain the required approvals from the Regional Office and the global team for support measures.\n\n**Job Requirements**\n\n•5-7+ years of experience in marketing, preferably with a background in the automotive industry.\n\n•Proven record running regional PR programmes, launches, events and campaigns across several markets.\n\n•Experience steering agencies and partners, including contracts, KPIs and budgets.\n\n•Excellent written and communication skills in English and Arabic. French is a strong advantage.\n\n•Ability to work in cross-functional teams, including with a global team in China across time zones.\n\n•Analytical and strategic thinking with a clear goal to the target, and the commercial sense to link brand activity to business results.\n\n•Assertiveness, perseverance, ability to drive change and a pragmatic approach.\n\n•Ability to steer external partners across all hierarchies without disciplinary responsibility.\n\n•Bachelor's or Master's degree in business administration, marketing, communications or similar disciplines.\n\n**How success is measured**\n\n•Brand standards followed across markets, dealers and agencies.\n\n•Quality and reach of earned media in each market.\n\n•Campaigns, launches and events delivered on time and on budget.\n\n•Brand health improving, with action plans agreed and delivered.\n\n•Partnerships that bring measurable value.",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "associate",
-   "company_industry": "Motor Vehicle Manufacturing",
-   "seen_at": "2026-12-12T04:56:09.342379+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.673037+00:00"
   },
   {
    "site": "linkedin",
@@ -114,7 +254,7 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4501382986",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -122,7 +262,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.355740+00:00"
+   "seen_at": "2026-12-13T05:22:31.672690+00:00"
   },
   {
    "site": "linkedin",
@@ -162,7 +302,7 @@
    "interval": "monthly",
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.350947+00:00"
+   "seen_at": "2026-12-13T05:22:31.668584+00:00"
   },
   {
    "site": "indeed",
@@ -182,7 +322,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.357767+00:00"
+   "seen_at": "2026-12-13T05:22:31.674719+00:00"
   },
   {
    "site": "indeed",
@@ -202,7 +342,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.351314+00:00"
+   "seen_at": "2026-12-13T05:22:31.668946+00:00"
   },
   {
    "site": "linkedin",
@@ -214,7 +354,7 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4499183141",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -222,7 +362,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.355755+00:00"
+   "seen_at": "2026-12-13T05:22:31.674775+00:00"
   },
   {
    "site": "indeed",
@@ -242,7 +382,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": "Media News And Publishing",
-   "seen_at": "2026-12-12T04:56:09.351103+00:00"
+   "seen_at": "2026-12-13T05:22:31.668731+00:00"
   },
   {
    "site": "linkedin",
@@ -254,15 +394,15 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4501312838",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "We're Hiring | Key Account Executive – Carrefour UAE\n\n**Location:**\nDubai, UAE\n\nWe are looking for a commercially driven and proactive\n**Key Account Executive**\nto manage and grow the Carrefour account in the UAE.\n\nThe ideal candidate should have experience in\n**Wellness, Beauty, Personal Care or similar FMCG categories**\n, with a strong background in modern trade/key account management and hands-on experience managing Carrefour UAE.\n\n**Key Responsibilities**\n\n**Key Account Management**\n\n* Manage the Carrefour account and build strong relationships with Head Office, Category Managers and Store Managers.\n* Identify opportunities to increase sales, market share and brand visibility.\n* Drive account growth through strategic customer relationship management.\n\n**Sales & Promotions**\n\n* Plan and coordinate promotions, campaigns, leaflets and in-store activities.\n* Ensure effective execution of promotions, pricing, displays and stock availability.\n* Follow up on LPOs, orders and store-level sales performance.\n* Monitor out-of-stock situations and take corrective action.\n\n**Principal & Brand Coordination**\n\n* Coordinate with principal companies on brand strategies and marketing plans.\n* Ensure brand strategies are implemented effectively across Carrefour stores.\n* Manage product listings, new launches, promotions and visibility activities.\n\n**Merchandising Team Management**\n\n* Lead and coordinate the merchandising team to achieve sales and visibility targets.\n* Work closely with the Merchandiser Supervisor to improve store execution.\n* Monitor store visits, shelf share, stock availability, displays and order follow-ups.\n* Ensure effective coordination between merchandising and delivery teams.\n\n**Customer Relationship & Field Visits**\n\n* Build strong relationships with Carrefour store teams.\n* Conduct regular store visits and proactively resolve operational challenges.\n* Monitor execution and identify opportunities to improve business performance.\n\n**Requirements**\n\n* 3–5 years of experience in Key Account Management or Modern Trade.\n* Experience in\n  **Wellness, Beauty, Personal Care, FMCG or related product categories**\n  .\n* Previous experience managing Carrefour UAE is highly preferred.\n* Good knowledge of Carrefour systems, LPO processes, promotions and store operations.\n* Experience managing merchandising teams.\n* Strong understanding of sales analysis and commercial operations.\n* Excellent negotiation, communication and relationship management skills.\n* Ability to manage customer and principal company relationships independently.\n* Proactive, commercially minded and solution-oriented.\n* **Arabic Language Proficiency – Preferred.**\n* **Valid UAE driving licence is mandatory.**\n\n**What We Are Looking For**\n\nA hands-on professional who can take ownership of the Carrefour account, drive sales growth, translate brand strategies into effective in-store execution and lead merchandising activities to deliver business results.",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.353606+00:00"
+   "job_level": "mid-senior level",
+   "company_industry": "Staffing and Recruiting",
+   "seen_at": "2026-12-13T05:22:31.670707+00:00"
   },
   {
    "site": "linkedin",
@@ -282,7 +422,7 @@
    "interval": null,
    "job_level": "mid-senior level",
    "company_industry": "Retail Apparel and Fashion",
-   "seen_at": "2026-12-12T04:56:09.356357+00:00"
+   "seen_at": "2026-12-13T05:22:31.672865+00:00"
   },
   {
    "site": "linkedin",
@@ -294,15 +434,15 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4499132479",
    "job_url_direct": null,
-   "description": "An established UAE-based healthcare and wellness distribution company is looking for an experienced\n**Digital Marketing Specialist**\nto develop and execute digital and social media strategies across a portfolio of international consumer brands in healthcare, supplements, wellness and premium food.\n\nThis is a hands-on role for someone who combines strategic thinking, creativity and strong digital marketing expertise. You will take ownership of brand-specific digital activities, from strategy and content creation to social media management, influencer campaigns, paid advertising and performance optimisation.\n\nWorking closely with Brand Management, Marketing, E-commerce and external partners, you will help strengthen brand visibility, connect with consumers and turn digital marketing investments into measurable commercial results.\n\n**What You Will Own**\n\n* **Brand Digital Strategy:**\n  Develop and execute digital and social media strategies for multiple product brands, aligned with their positioning, target audiences and commercial objectives.\n* **Social Media Management:**\n  Take full ownership of brand social media channels, including content planning, calendars, publishing, community management, audience engagement and growth.\n* **Content Creation & Production:**\n  Develop creative concepts, engaging copy, social media assets and short-form videos, while coordinating with designers, content creators and agencies when required.\n* **Influencer & Creator Marketing:**\n  Plan and manage influencer campaigns, including creator selection, briefing, content approvals, user-generated content (UGC), execution and performance measurement.\n* **Paid Media & Budget Management:**\n  Plan, execute and optimise advertising campaigns across Meta, Google, TikTok, Snapchat and other relevant platforms, managing approved budgets and improving campaign returns.\n* **Analytics & Performance:**\n  Monitor reach, engagement, traffic, conversions, customer acquisition costs and advertising returns using GA4, Meta Insights and other analytics tools.\n* **E-commerce Integration:**\n  Work closely with E-commerce teams to drive qualified traffic, support online sales campaigns and improve conversion performance across Amazon, Noon and brand stores.\n* **Brand Consistency & Compliance:**\n  Ensure digital campaigns, advertising claims, creative materials and influencer content follow approved brand guidelines and applicable healthcare advertising requirements.\n* **Innovation & Improvement:**\n  Explore emerging digital trends, AI-powered tools and automation opportunities to improve content quality, campaign effectiveness and marketing efficiency.\n\n**What Makes You a Strong Fit**\n\n* You can independently develop a digital and social media strategy and personally bring it to life.\n* You have managed multiple consumer brands with different audiences, positioning and commercial priorities.\n* You are comfortable creating content, publishing posts, managing online communities and running paid campaigns, not just coordinating agencies.\n* You have hands-on experience managing digital advertising budgets and optimising campaign performance.\n* You understand influencer marketing and can demonstrate successful campaigns with measurable results.\n* You know how to balance brand awareness and audience engagement with traffic, conversions and commercial outcomes.\n* You are creative, analytical, organised and comfortable managing multiple projects and stakeholders.\n\n**Must Have**\n\n* Bachelor's degree in Marketing, Digital Media, Communications or a related discipline, or equivalent relevant professional experience.\n* **4 - 7 years of progressive experience in digital and social media marketing**\n  , with clear ownership of strategy and execution.\n* **Direct experience marketing healthcare, nutraceutical, supplement or wellness products.**\n* Proven experience developing and executing digital and social media strategies across multiple consumer brands or product categories.\n* Strong hands-on experience managing social media accounts, content calendars, publishing and community engagement.\n* Practical content creation skills, including copywriting, social media visuals and short-form video.\n* Demonstrated experience planning and executing influencer and creator campaigns.\n* Hands-on expertise in\n  **Meta Ads and Google Ads**\n  , including budget management, audience targeting and campaign optimisation.\n* Working knowledge of GA4, social media analytics and digital marketing performance indicators.\n* Strong analytical, creative, communication and stakeholder management skills.\n\n**Nice to Have**\n\n* Experience managing digital marketing activities across a large portfolio of consumer brands.\n* Experience with TikTok Ads and Snapchat Ads.\n* Exposure to e-commerce platforms such as Amazon, Noon or Shopify.\n* Proficiency in Canva, CapCut, Figma, Adobe Creative Suite or similar content creation tools.\n* Knowledge of SEO, SEM, CRM, email marketing and marketing automation.\n* Certifications in Google Ads, Meta Blueprint, HubSpot or similar platforms.\n* Experience using AI-powered content creation and marketing automation tools.\n\n**Interested?**\n\nIf you enjoy building brands, creating content that connects with consumers and running digital campaigns that deliver measurable results, we would like to hear from you.\n\n**Apply through LinkedIn with your updated CV and a portfolio or links to social media, influencer and paid advertising campaigns you have personally managed.**\n\nThe employer's identity will be disclosed to shortlisted candidates during the recruitment process.",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Broadcast Media Production and Distribution",
-   "seen_at": "2026-12-12T04:56:09.358724+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.674753+00:00"
   },
   {
    "site": "linkedin",
@@ -322,7 +462,7 @@
    "interval": "yearly",
    "job_level": "mid-senior level",
    "company_industry": "Semiconductor Manufacturing",
-   "seen_at": "2026-12-12T04:56:09.363514+00:00"
+   "seen_at": "2026-12-13T05:22:31.679282+00:00"
   },
   {
    "site": "linkedin",
@@ -334,7 +474,7 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4500104917",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -342,7 +482,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.361927+00:00"
+   "seen_at": "2026-12-13T05:22:31.679981+00:00"
   },
   {
    "site": "linkedin",
@@ -354,7 +494,7 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4501504787",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -362,7 +502,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.363126+00:00"
+   "seen_at": "2026-12-13T05:22:31.679080+00:00"
   },
   {
    "site": "linkedin",
@@ -374,15 +514,15 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4499523040",
    "job_url_direct": null,
-   "description": "**Description**\nWe are seeking a highly organized Field Marketing Manager to execute regional field marketing initiatives with a specific focus on integrating channel partners into events and campaigns.\n  \n  \nThis role works day‑to‑day with counterparts in the IMETA region to operationalize regional plans, ensuring partners are embedded into execution where they accelerate scale, impact, and pipeline. The Field Marketing Manager plays a critical role in executing on strategy, adhering to its set budget, coordinating logistics, enabling partner participation, and delivering clear post‑program reporting on performance. This position reflects our unified Field + Channel Marketing model, where partners are central to how we go to market, not an adjacent function.\n  \n  \n**Key Responsibilities**\n***Regional Field Marketing Execution***\n\n* Execute regional field marketing plans, including events, roadshows, executive programs, webinars, and integrated campaigns\n* Coordinate timelines, deliverables, and logistics across multiple in‑region activities\n* Work with internal stakeholders to deliver amazing events with the right thought leaders and Exabeam personnel.\n* Own and execute Exabeam Saudi Arabia’s social media, content and Public Relations campaigns to ensure strong share of voice for Exabeam in the market.\n* Coordinate the engagement with key academic institutions in the Kingdom to organize events and programs within the student community and promote these activities externally.\n\n***Partner Integration & Co***\n***‑***\n***Marketing***\n\n* Embed channel partners into regional field initiatives, including co‑hosted events, joint campaigns, and partner‑supported roadshows\n* Coordinate partner participation (speakers, promotion, logistics, co‑branding) to ensure seamless execution\n* Support the use of MDF and co‑marketing funds as part of regional plans, in alignment with partner program guidelines\n\n***Events & Campaign Operations***\n\n* Manage operational aspects (reporting, budgeting, coordination) of field and partner‑inclusive events: vendor, asset readiness, timelines, and on‑site or virtual support\n* Ensure field and partner events are set up correctly for tracking and follow‑up, working with Marketing Operations as needed\n* Support post‑event follow‑through, including attendee lists, partner alignment, and handoff to Sales\n\n***Measurement, Reporting & Optimization***\n\n* Own post‑program reporting for regional field initiatives, including partner‑influenced activities\n* Track performance metrics such as attendance, leads, pipeline influence, and partner participation\n\n***Cross***\n***‑***\n***Functional Collaboration***\n\n* Work closely with Field Marketing, Channel, Sales, and Marketing Operations teams to support integrated execution\n* Act as a connector between regional field priorities and partner capabilities, helping teams scale what works\n\n**Required Qualifications**\n\n* 4+ years of experience in field marketing, marketing coordination, or regional marketing operations\n* Hands‑on experience supporting events and campaigns in a B2B environment\n* Strong organizational skills with the ability to manage multiple concurrent initiatives across countries or markets\n* Comfortable working with reporting, tracking, and campaign performance data\n* Fluent in English and Arabic speaking is a must.\n* Flexibility to travel within KSA to execute activities within the Kingdom if required.\n\n**Preferred Qualifications**\n\n* Experience working with or alongside channel partners, distributors, or system integrators.\n* Familiarity with co‑marketing, MDF, or joint go‑to‑market initiatives\n* Exposure to regional or multi‑country execution models in Europe\n* Interest in enterprise technology or cybersecurity markets\n\n**What Success Looks Like**\nRegional field programs execute on time, on brand, and with strong partner participation. The program is meant to easily activate and integrate partners into events and campaigns. Regional performance reporting clearly shows field impact with partner contribution.\n  \n  \n**Why Join Us**\nYou’ll play a hands‑on role in scaling partner impact across a strategically important region, working at the intersection of field marketing, channel strategy, and execution excellence. This is an ideal role for someone looking to grow deeper expertise in partner‑driven go‑to‑market while gaining exposure to regional and global marketing operations.",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Computer and Network Security",
-   "seen_at": "2026-12-12T04:56:09.363333+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.679095+00:00"
   },
   {
    "site": "linkedin",
@@ -394,7 +534,107 @@
    "date_posted": "2026-12-11",
    "job_url": "https://www.linkedin.com/jobs/view/4500160010",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "**This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager, Food Service based in Saudi Arabia.**\nWe are seeking an experienced and commercially driven Key Account Manager to lead strategic partnerships and accelerate growth across the foodservice channel. In this role, you will manage major customer accounts, strengthen retailer relationships, and identify opportunities to expand product distribution and market presence. You will oversee account strategies, promotional initiatives, and new product launches while collaborating with sales, marketing, finance, distributors, and field teams. Your work will directly contribute to revenue growth, customer profitability, and long-term business development. This is an exciting opportunity to join a fast-growing consumer packaged goods environment where initiative, adaptability, and collaboration are highly valued. You will have the opportunity to influence commercial strategy while helping bring innovative beverage products to a wider audience.\n  \n  \n**Accountabilities**\n\n* Manage all commercial activities and strategic relationships across an assigned portfolio of key foodservice accounts.\n* Develop and execute account plans designed to drive revenue growth, expand distribution, and strengthen long-term customer partnerships.\n* Coordinate day-to-day account activities, promotional calendars, and cost-effective retail and foodservice programming.\n* Identify opportunities to increase beverage category performance, customer sales volumes, and overall profitability.\n* Lead new product and innovation presentations to key retail and foodservice partners, ensuring successful and timely launches of new flavors and product lines.\n* Collaborate with field sales teams, broker partners, and distributors to implement commercial and marketing strategies effectively at the store level.\n* Monitor account performance, track business priorities, and provide regular updates to senior sales leadership on goals, strategies, and ongoing initiatives.\n* Work closely with finance and sales leadership to support accurate sales forecasting, demand planning, and inventory coordination.\n* Track and evaluate trade spending, promotional investments, and return on investment to ensure commercial efficiency.\n* Partner with marketing teams to increase brand awareness and coordinate customer-specific campaigns and promotional programs.\n* Identify emerging market opportunities, monitor customer behavior, and recommend strategies to improve account performance.\n* Take ownership of projects and initiatives while collaborating with cross-functional teams in a fast-paced, evolving business environment.\n\n**Requirements**\n\n* At least 5 years of professional experience in the Consumer Packaged Goods (CPG) industry, with a strong understanding of its commercial dynamics.\n* Minimum of 3 years of experience managing large foodservice accounts, preferably within workplace dining, healthcare, and education sectors, including high schools and universities.\n* Strong understanding of key account management, business development, distribution strategies, and customer relationship management.\n* Demonstrated ability to develop strategic account plans, manage promotional programs, and deliver measurable commercial results.\n* Experience presenting new products and negotiating business opportunities with major retail and foodservice partners.\n* Familiarity with sales forecasting, demand planning, trade spending, and performance analysis.\n* Excellent planning, organizational, and project management skills, with the ability to manage multiple priorities independently.\n* Strong written, verbal, interpersonal, and presentation skills, particularly when engaging with senior stakeholders and external partners.\n* Proactive and entrepreneurial mindset, with the ability to take ownership of projects and drive initiatives from conception through execution.\n* Comfortable working in a dynamic, fast-growing environment where priorities may evolve and adaptability is essential.\n* Strong analytical and problem-solving abilities, with a genuine interest in understanding customer behavior and identifying growth opportunities.\n* Proficiency in Microsoft Office applications; familiarity with collaboration tools such as Slack and Microsoft Teams is preferred.\n* Flexibility to work occasional evenings and weekends when required.\n* Valid driver's license, reliable transportation, and proof of vehicle insurance.\n* Strong alignment with a mission-driven approach to business, collaborative teamwork, continuous improvement, and meaningful consumer impact.\n\n**Benefits**\n\n* Annual base salary ranging from $95,000 to $110,000 USD, plus performance-based bonus.\n* Fully remote working arrangement.\n* Opportunity to work in a fast-growing and innovative consumer goods environment.\n* High level of ownership and influence over strategic customer accounts and commercial initiatives.\n* Collaborative, supportive, and feedback-oriented working culture.\n* Opportunities for professional development and career growth.\n* Exposure to cross-functional projects involving sales, marketing, finance, and distribution teams.\n* Opportunity to contribute to the expansion of innovative beverage products and a health-focused consumer mission.\n* A culture that values initiative, transparency, thoughtful decision-making, and continuous learning.\n* Reasonable accommodations available during the recruitment process and employment for qualified individuals.\n\n**How Jobgether Works**\nWe use an\n**AI-powered matching process**\nto ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\n  \n  \nWe appreciate your interest and wish you the best!\n  \n  \nWhy Apply Through Jobgether?\n  \n  \n**Data Privacy Notice:**\nBy submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\n  \n  \nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+   "emails": [],
+   "min_amount": 95000.0,
+   "max_amount": 110000.0,
+   "currency": "USD",
+   "interval": "yearly",
+   "job_level": "mid-senior level",
+   "company_industry": "Internet Marketplace Platforms",
+   "seen_at": "2026-12-13T05:22:31.679647+00:00"
+  },
+  {
+   "site": "indeed",
+   "title": "Innovation Specialist",
+   "company": "The Emirates Group",
+   "location": "Dubai, DU, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-11",
+   "job_url": "https://ae.indeed.com/viewjob?jk=7f93f4cddfc16238",
+   "job_url_direct": "https://www.emiratesgroupcareers.com/search-and-apply/23716",
+   "description": "##### **Job Purpose**\n\n  \n\nAt Emirates, we believe in connecting the world, to and through, our global hub in Dubai and in constantly innovating to ensure our customers ‘Fly Better’.\n\nEmirates Group IT thrives on the dynamic nature of technology. Being pioneers in aviation innovation, we're always at the forefront, pushing boundaries. We're on the lookout for exceptional IT professionals to fortify our position as leaders in the industry.\n\nEmbark on a journey with the world’s largest international airline and become a vital part of our cutting-edge information and technology team as an **Innovation Specialist.**\n\n  \n\nJoin our Technology Futures & Innovation team, where innovation is at the heart of everything we do. Bringing cutting-edge solutions to the products and services we offer has been key to our past success and will drive our future prosperity . We’re looking for someone who can turn emerging technologies into large‑scale, production‑ready capabilities with strong delivery practices and operational rigor. You’ll work closely with teams across the business while also operating independently to drive outcomes. If you’re experienced in scaling innovation, improving operational readiness, and collaborating to embed new capabilities at pace, we invite you to apply and help shape the future of Emirates Group as an **Innovation Specialist.**\n\n  \n\n**In this role you will**\n\n* Develop the innovation funnel in coordination with the innovation channel managers by working with IT colleagues and business partners across the IT portfolios. Organize design thinking sprints to identify problems and opportunities for innovation.\n* Assess the progression of work through various stages of the innovation funnel by collaborating with different innovation channel managers (e.g. strategic technology partners, incubator start-ups, academic partners, and hackathons) and provide regular status reports to the Innovation Leadership Team.\n* Track and monitor ideas in the innovation funnel assigned to each channel, leveraging the skills and abilities of each, and support the progression and delivery as required, working closely with IT Change Managers, IT Engagement Team, and the Innovation Channel Managers.\n* Identify, develop, and utilize the necessary tools and reports (Metrics) to manage the innovation office and the innovation funnel.\n* Conduct innovation workshops, training events, and presentations. Develop training and workshop materials for external and internal programs. Organise and coordinate internal IT and business forums for innovation.\n* Develop the innovation brand with necessary metrics of evaluation, including the development of a group-wide innovation communication strategy, and the review and development or revamp of current communication channels.\n* Drive a positive change in the innovation culture and identify opportunities to develop employee crowdsourcing of innovation ideas including the creation and maintenance of an employee portal/hackathon platform to promote employee engagement and a culture of innovation.\n* Work closely with the projects team on developing and executing innovation aspects and scope of projects.\n* Conduct research on innovation ecosystem and contribute to potential projects for stakeholders.\n\n##### **Qualification**\n\n**Qualifications and Experience**\n\n* Degree in Management, Technology, or Innovation\nMinimum of 5 years experience in Information Technology, Technology Innovation, or other related fields  \n\n  \n\n**To be consider for the role you must meet the below requirements:**\n\n* Experience in dynamic, fast‑paced environments and enjoys turning ideas into tangible business impact\n* Hands‑on experience delivering innovation initiatives or managing large‑scale technology programmes\n* Strong ability to navigate change within complex, matrixed organisations\n* Blended product thinking with project discipline to drive ideas from concept to execution\n* Comfortable supporting and delivering workshops, events, and innovation engagements when required\n* Experience of working across strategy, research, stakeholder engagement, coordination, and delivery\n* Highly collaborative, proactive, and adaptable team player\nPassionate about shaping the future of technology and innovation within the Emirates Group  \n\n  \n\n**Preferred Skills**\n\n* Understanding of the Aviation, Travel, or Tourism Industry\n\n**Leadership Role** : No\n\n##### **Salary & benefits**\n\nJoin us in Dubai and enjoy an attractive tax-free salary and travel benefits that are exclusive to our industry, including discounts on flights and hotels stays around the world. Find out what it’s like to live and work in our fast-paced, cosmopolitan home city in the Dubai Lifestyle section of our website www.emirates.com/careers",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": "Aerospace And Defense",
+   "seen_at": "2026-12-13T05:22:31.665215+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "EMEA White Space Channel Marketing Specialist",
+   "company": "Eaton",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4491607074",
+   "job_url_direct": null,
+   "description": "Location: Flexible across EMEA\n  \n  \nTravel: Approximately 25% across EMEA\n  \n  \n**About Eaton And Our White Space Business**\nAt Eaton, we are committed to improving quality of life and protecting the environment through the use of power management technologies and services.\n  \n  \nWithin our EMEA business, our White Space activity supports the evolving needs of data centres and IT environments through Eaton’s portfolio of power management solutions. Our Channel organisation plays a key role in accelerating this growth by developing strong partner relationships, enabling our partner ecosystem and creating demand across the region.\n  \n  \nWe are now looking for an EMEA White Space Channel Marketing Specialist to help strengthen our channel marketing activities and support the continued growth of this strategic business across EMEA.\n  \n  \n**What You’ll Do**\nAs our EMEA White Space Channel Marketing Specialist, you will drive channel marketing activities across the region, working closely with Sales, Marketing, Product teams and our partner ecosystem.\n  \n  \n**You Will**\n\n* Execute the EMEA White Space channel marketing strategy and support the development and engagement of priority partners.\n* Develop and deliver partner marketing plans, campaigns, events, webinars and demand-generation activities.\n* Manage Market Development Funds (MDF) and measure the impact of channel marketing investments.\n* Drive adoption of the White Space specialisation, certification, training and partner benefits within Eaton’s IT Channel Partner Program.\n* Coordinate partner enablement and marketing content across EMEA, working with Sales, Product teams and subject matter experts.\n* Improve partner segmentation and targeting through effective use of Salesforce and partner data.\n* Track campaign performance, partner engagement, leads and pipeline, using insights to optimise future activities.\n* Gather partner and Sales feedback and identify opportunities to strengthen Eaton’s partner ecosystem across EMEA.\n\n**Qualifications**\n\n* Bachelor’s degree in Marketing, Communications, Business or a related field.\n* 3–5 years of experience in B2B marketing, ideally within Channel or Partner Marketing.\n* Experience developing and executing partner marketing, demand-generation or lead-generation campaigns.\n* Strong experience collaborating with Sales and cross-functional stakeholders.\n* Comfortable using data and KPIs to measure marketing performance and drive decisions.\n* Experience working in an international, cross-functional environment.\n* Excellent written and verbal communication skills in English.\n\n**Skills**\n\n* You are customer and partner focused, collaborative and hands-on, with strong communication, influencing and organisational skills.\n* Experience in IT Channel, System Integrators, partner programs, MDF, Salesforce/CRM, PRM, partner enablement or data centre/IT infrastructure environments would be an advantage.\n\nWhy join Eaton ?\n  \n  \n\n* Join a high-growth, strategic business with strong ambitions across EMEA.\n* Take on a visible international role, working across markets and with Sales, Marketing, Product teams and partners.\n* Help shape and grow our White Space partner ecosystem, with the opportunity to make a tangible impact on demand generation and business growth.\n* Join a collaborative, inclusive environment where you can develop your expertise, broaden your international exposure and grow your career.\n\nWe're on an ambitious growth journey towards doubling our sales across EMEA by 2030 —and we're looking for people who want to help shape that success.\n  \n  \nAll positions may require participation in video and in-person interviews as part of the hiring process. All candidates will be evaluated based on job-related competencies, and all candidates’ privacy rights and data security will be protected in accordance with applicable laws.\n  \n  \nWe are committed to ensuring equal employment opportunities for job applicants and employees. Our recruitment processes use balanced selection criteria and avoid unlawful discrimination against applicants on the basis of their age, colour, disability, marital status, national origin, gender, gender identity, genetic information, race or racial origin, religion, sexual orientation or any other status protected or required by law.",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": "mid-senior level",
+   "company_industry": "Appliances, Electrical, and Electronics Manufacturing",
+   "seen_at": "2026-12-13T05:22:31.668048+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Product Manager",
+   "company": "ORO24 Developments",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4501313779",
+   "job_url_direct": null,
+   "description": "**Job Purpose**\n\nThe Product Manager is responsible for identifying, developing, sourcing, and managing a differentiated portfolio of products that drive business growth and profitability. The role oversees the complete product lifecycle, from market research and concept development to sourcing, testing, pricing, launch, merchandising, and channel expansion. The focus is on delivering high-margin, innovative, functional, and scalable products that meet customer needs and business objectives.\n\n**Key Responsibilities**\n\n1. Product Strategy & Portfolio Management\n\n* Identify, evaluate, and select profitable product opportunities aligned with business goals.\n* Develop and manage a diversified product portfolio.\n* Drive product innovation and differentiation within the market.\n\n2. Market Research & Consumer Insights\n\n* Conduct market, competitor, and consumer research to identify trends and opportunities.\n* Analyze customer needs and purchasing behavior.\n* Translate market insights into actionable product strategies.\n\n3. International Sourcing & Supplier Management\n\n* Source products and materials from international suppliers and manufacturers.\n* Build and maintain strong relationships with vendors, particularly in key sourcing markets such as China.\n* Collaborate with suppliers to improve quality, cost efficiency, and innovation.\n\n4. Product Development & Innovation\n\n* Lead product development from concept through commercialization.\n* Develop multifunctional, modular, and space-saving product concepts.\n* Coordinate with design and R&D teams to enhance product functionality and customer value.\n\n5. Quality Assurance & Compliance\n\n* Ensure products meet required quality, safety, durability, and regulatory standards.\n* Oversee product testing, certifications, and packaging compliance.\n* Address product quality concerns and implement corrective actions when required.\n\n6. Pricing, Margin & Inventory Management\n\n* Develop pricing strategies to maximize profitability and market competitiveness.\n* Monitor product margins, costing, and sales performance.\n* Support inventory planning to optimize stock levels and reduce excess inventory.\n\n7. Cross-Functional Collaboration\n\n* Partner with Procurement, Sales, Marketing, Operations, Finance, and R&D teams to ensure successful product execution.\n* Facilitate effective communication and alignment across stakeholders.\n* Drive timely product launches and ongoing product performance reviews.\n\n8. Merchandising & Product Presentation\n\n* Define product positioning and presentation strategies.\n* Oversee packaging, branding, and merchandising standards.\n* Ensure products are effectively displayed to maximize customer engagement and sales.\n\n9. E-Commerce & Channel Development\n\n* Ensure products are ready for online and omnichannel sales.\n* Develop product specifications, descriptions, images, and digital content.\n* Support expansion into new sales channels and marketplaces.\n\n10. Governance, Documentation & Process Compliance\n\n* Maintain accurate product documentation, supplier records, certifications, and specifications.\n* Ensure compliance with company policies and product management procedures.\n* Monitor and improve product development processes and controls.\n\n**Qualifications & Experience**\n\n* Bachelor's degree in business administration, Product Management, Retail Management, Supply Chain, Engineering, Design, Marketing, or a related field.\n* Minimum 5 years of experience in Product Management, Product Development, Sourcing, Retail, Home Décor, Furniture, Consumer Products, or a related industry.\n* Proven experience working with international manufacturers and suppliers, preferably in China or other key sourcing markets.\n* Strong understanding of product costing, pricing strategies, margin management, quality assurance, and inventory planning.\n* Demonstrated experience in managing products from concept development through commercial launch.\n* Strong commercial acumen with the ability to identify profitable growth opportunities.\n\n**Key Competencies**\n\n* Product Strategy & Portfolio Management\n* Commercial & Business Acumen\n* Market Research & Consumer Insights\n* Product Development & Innovation\n* Supplier & Vendor Management\n* Negotiation & Cost Optimization\n* Quality Assurance & Value Engineering\n* Pricing & Margin Analysis\n* Inventory Planning & Forecasting\n* Project & Stakeholder Management\n* Analytical & Data-Driven Decision Making\n* Creative & Design Thinking\n* Communication & Presentation Skills\n* Attention to Detail & Process Discipline",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": "mid-senior level",
+   "company_industry": "Real Estate",
+   "seen_at": "2026-12-13T05:22:31.671822+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Product Manager",
+   "company": "Kayzin Recruitment",
+   "location": "Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4499108960",
+   "job_url_direct": null,
+   "description": "**Product Manager – eCommerce Payments**\n\nWe're hiring for an emerging UAE-based payments company that is building a platform to simplify payment acceptance, improve transaction success rates and give merchants actionable business intelligence 🧠\n\n**The role**\n\nYou will lead the development, enhancement and commercialisation of the company's payment gateway products, combining strong payments knowledge with technical understanding and a merchant-first mindset.\n\n**What you'll do**\n\n* Own the product roadmap for the eCommerce payment gateway\n* Turn business requirements into product specifications, user stories and development priorities\n* Manage integrations with acquiring banks, payment processors, card schemes and alternative payment methods\n* Improve transaction success rates, payment routing and checkout experiences\n* Own the merchant onboarding journey, dashboards, reporting and reconciliation\n* Work with Engineering, Operations, Compliance, Risk, Sales and Partnerships teams\n\n**What you'll bring**\n\n* 3-5 years of relevant experience, with 1+ years in payment gateway or eCommerce payment product management being a MUST\n* Strong understanding of the UAE or wider Middle East payments ecosystem\n* Experience with REST APIs, payment integrations and Agile product development\n* Strong analytical, stakeholder management and problem-solving skills\n\n**Why join**\n\nPlay a pivotal role in building a payments company from an early stage, influence product strategy and work on solutions that combine digital payments, automation and AI.\n\n**Interested?**\nSend your CV or contact details and we'll set up a call to talk it through.",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": "mid-senior level",
+   "company_industry": "Staffing and Recruiting",
+   "seen_at": "2026-12-13T05:22:31.671994+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Group Product Manager",
+   "company": "talabat",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4500117284",
+   "job_url_direct": null,
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -402,7 +642,127 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.361079+00:00"
+   "seen_at": "2026-12-13T05:22:31.672028+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Marketing Manager",
+   "company": "Exalt Recruitment",
+   "location": "Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4501328453",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.672900+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Senior Marketing Manager - CIBG.MCG - Wholesale Marketing",
+   "company": "Mashreq",
+   "location": "United Arab Emirates",
+   "country": "UAE",
+   "city": "United Arab Emirates",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4501380021",
+   "job_url_direct": null,
+   "description": "The Senior Marketing Manager, Client Engagement & Partnerships, will lead the design, planning, and execution of marketing programs that strengthen client relationships, amplify Mashreq’s thought leadership, and elevate the bank’s profile across institutional, corporate, and ecosystem audiences.\n  \n  \nThis role will be pivotal in delivering high-impact client engagement experiences, content-driven partnerships, and ecosystem collaborations across Corporate Banking, FinTech, Energy, Treasury, and Sustainability — positioning Mashreq as a thought leader in innovation, finance, and ESG transformation.\n  \n  \nKey outcomes include enhancing client engagement, increasing brand influence across key platforms (including social media), and driving alignment with CIBG’s business priorities and Mashreq’s “Rise Every Day” brand purpose.\n  \n  \nThis is an opportunity to help shape client engagement and make a real difference in our go-to-market approach. You will:\n  \n  \nDesign and delivery of client engagement initiatives with internal and external partners to generate preference for Mashreq.\n  \nEstablish a framework for running our content marketing and sharing best practices across the team.\n  \nWork collaboratively with industry sector leads, product leads, and various marketing channels to increase client nurturing opportunities.\n  \nAmplify Mashreq’s thought leadership across digital platforms and social media.\n  \n  \nThis role is based at Mashreq Bank’s global headquarters in Dubai and will manage a team and budget reporting to the SVP Marketing – Corporate and Investment Banking.",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": "mid-senior level",
+   "company_industry": "Banking",
+   "seen_at": "2026-12-13T05:22:31.672992+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Digital Content & Marketing Manager",
+   "company": "Whizz HR",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4501353962",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.673016+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Marketing Executive (Supervisor)",
+   "company": "Element",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "country": "UAE",
+   "city": "Dubai",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4500522392",
+   "job_url_direct": null,
+   "description": "**Additional Information**\n**Job Number**\n26161711\n  \n  \n**Job Category**\nSales & Marketing\n  \n  \n**Location**\nAl Khail Road, AL Jaddaf Area, Dubai Street 26, Dubai 121515, United Arab EmiratesVIEW ON MAP\n  \n  \n**Schedule**\nFull Time\n  \n  \n**Located Remotely?**\nN\n  \n  \n**Position Type**\nNon-Management\n  \n  \n**Position Summary**\nPromote awareness of brand image internally and externally. Use sales techniques that maximize revenue while maintaining existing guest loyalty to Marriott. Communicate with potential owners via telephone to set up preview package sales/tours. Encourage guests or callers to purchase or schedule preview package sales/tours. Explain details and requirements related to attending a sales presentation to potential owners. Verify that individuals meet eligibility requirements for preview package sales/tours prior to scheduling a tour for a Marriott vacation club property. Determine and give complimentaries to guests as gifts for their patronage (e.g., rewards points, show tickets). Perform general office duties to support Sales & Marketing (e.g., filing, sending emails, typing, faxing). Receive, record, and relay messages accurately, completely, and legibly.\n  \n  \nAssist management in training, evaluating, counseling, and motivating and coaching employees; serve as a role model and first point of contact of the Guarantee of Fair Treatment/Open Door Policy process. Follow all company policies and procedures; ensure uniform and personal appearance are clean and professional; maintain confidentiality of proprietary information; protect the privacy and security of guests and coworkers. Welcome and acknowledge all guests according to company standards; anticipate and address guests’ service needs; thank guests with genuine appreciation. Speak with others using clear and professional language; prepare and review written documents accurately and completely; answer telephones using appropriate etiquette. Develop and maintain positive working relationships with others; support team to reach common goals; listen and respond appropriately to the concerns of other employees. Ensure adherence to quality expectations and standards. Move, lift, carry, push, pull, and place objects weighing less than or equal to 10 pounds without assistance. Perform other reasonable job duties as requested by Supervisors.\n  \n  \n**Preferred Qualifications**\nEducation: High school diploma or G.E.D. equivalent.\n  \n  \nRelated Work Experience: At least 1 year of related work experience.\n  \n  \nSupervisory Experience: No supervisory experience.\n  \n  \nLicense or Certification: None\n  \n  \n*At Marriott International, we are dedicated to being an equal opportunity employer, welcoming all and providing access to opportunity. We actively foster an environment where the unique backgrounds of our associates are valued and celebrated. Our greatest strength lies in the rich blend of culture, talent, and experiences of our associates. We are committed to non-discrimination on any protected basis, including disability, veteran status, or other basis protected by applicable law.*\nAt Element, we believe that travelers deserve more than a place to stay. They need a place to thrive, where they can start every day feeling fresh, focused, and alive. Whether they’re stopping by for a few days or settling in for a few weeks, time away from home shouldn’t mean time away from life. Our travelers recognize and appreciate our approachable, multidimensional staff, who are energized by helping guests find their balance at Element. We help our guests live life away as they do at home, no matter how long they stay, with an eco-minded philosophy and a passion for well-being. If you’re an active optimist who doesn’t second guess connecting with like-minded guests and creating a warm, comforting space for yourself and those around you, we invite you to explore career opportunities with Element. In joining Element, you join a portfolio of brands with Marriott International.\n**Be**\nwhere you can do your best work,\n**begin**\nyour purpose,\n**belong**\nto an amazing global team, and\n**become**\nthe best version of you.",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": "entry level",
+   "company_industry": "Advertising Services",
+   "seen_at": "2026-12-13T05:22:31.674976+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Marketing Executive",
+   "company": "Shangri-La Group",
+   "location": "Jiddah, Makkah, Saudi Arabia",
+   "country": "KSA",
+   "city": "Jiddah",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4459171390",
+   "job_url_direct": null,
+   "description": "**Find Your Shangri-La in Shangri-La**\n**Shangri-La Jeddah**\nAnchored on the new Jeddah Waterfront along the shores of the Red Sea, Shangri-La Jeddah sets a new standard for luxury in the city. Floor-to-ceiling windows throughout the hotel invite the outdoors in, and the stylish interiors reflect the endless blue of the sea and sandy beaches right outside. A dedicated Kids Club and supervised play area provides the canvas for families to create unforgettable memories, while innovative dining concepts promise to satisfy the most refined palates.\n  \n  \n\n* 203 stylish rooms and suites plus 17 luxury serviced apartments.\n* 5 restaurants and lounges, including the legendary Shang Palace\n* Convenient for Jeddah’s popular landmarks and Red Sea Mall\n* 116 privately owned Burj Assila Residences. They also have access to The Wellness Club facilities.\n\n**Job Summary**\nThe Marketing Executive will support and strengthen property-level marketing execution, with a strong focus on daily content creation, agency coordination, graphic design, campaign delivery, and F&B marketing activations. You will also contribute to driving conference and banquet revenues and enhancing the hotel’s overall brand presence.\n  \n  \n**As Marketing Executive, We Rely On You To**\n\n* Strengthen property-level marketing execution across daily marketing activities.\n* Create and coordinate engaging daily content for the hotel’s digital and social media channels.\n* Coordinate with external agencies and creative partners to deliver marketing initiatives effectively.\n* Support graphic design and development of marketing collateral in line with Shangri-La brand standards.\n* Coordinate and execute marketing campaigns and promotional activities.\n* Support internal departments with marketing activations, promotions, and events to drive awareness and revenue.\n* Monitor market trends and competitor activities to identify opportunities.\n* Coordinate with internal departments to ensure timely and effective execution of marketing activities.\n* Maintain marketing calendars, content schedules, and campaign reports.\n\n**What We're Looking For**\n\n* Bachelor’s degree in Marketing, Business Administration, Communications, Hospitality Management, or a related field.\n* Minimum 2 years of experience in marketing, preferably within the hospitality industry or with creative agency background.\n* Experience in content creation, social media, campaign execution, and F&B marketing.\n* Strong graphic design and creative content development skills.\n* Excellent communication, coordination, and interpersonal skills.\n* Strong attention to detail and ability to manage multiple projects and deadlines.\n* Creative, proactive, and results-oriented approach.\n\n**Why Join Us**\n\n* A workplace that values your passion and supports self-realization and personal growth.\n* Structured learning and development pathways with real opportunities to advance your professional craft and leadership skills.\n* Competitive benefits, recognition programs, and colleague stay/travel perks that reward your contribution and dedication.\n* Teams that promote inclusion and respect, value diversity, and foster a secure environment where everyone can thrive.\n\nWe are an equal opportunity employer. Applications from all qualified candidates are welcomed. All information provided by applicants will be treated in and used only for recruitment purposes.\n  \n  \nWe appreciate your interest in joining us. Please note that only successful candidates will be contacted.\n  \n  \nAnchored on the new Jeddah Waterfront along the shores of the Red Sea, Shangri-La Jeddah sets a new standard for luxury in the city. Floor-to-ceiling windows throughout the hotel invite the outdoors in, and the stylish interiors reflect the endless blue of the sea and sandy beaches right outside. A dedicated Kids Club and supervised play area provide the canvas for families to create unforgettable memories, while innovative dining concepts promise to satisfy the most refined palates.",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": "entry level",
+   "company_industry": "Hospitality, Travel Arrangements, and Food and Beverage Services",
+   "seen_at": "2026-12-13T05:22:31.679961+00:00"
+  },
+  {
+   "site": "linkedin",
+   "title": "Category Specialist",
+   "company": "ASMO",
+   "location": "Saudi Arabia",
+   "country": "KSA",
+   "city": "Saudi Arabia",
+   "date_posted": "2026-12-11",
+   "job_url": "https://www.linkedin.com/jobs/view/4476704705",
+   "job_url_direct": null,
+   "description": "",
+   "emails": [],
+   "min_amount": null,
+   "max_amount": null,
+   "currency": null,
+   "interval": null,
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.677139+00:00"
   },
   {
    "site": "linkedin",
@@ -462,7 +822,7 @@
    "interval": "monthly",
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.345758+00:00"
+   "seen_at": "2026-12-13T05:22:31.665568+00:00"
   },
   {
    "site": "indeed",
@@ -482,7 +842,7 @@
    "interval": "monthly",
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.344806+00:00"
+   "seen_at": "2026-12-13T05:22:31.665310+00:00"
   },
   {
    "site": "indeed",
@@ -502,7 +862,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.345517+00:00"
+   "seen_at": "2026-12-13T05:22:31.666182+00:00"
   },
   {
    "site": "indeed",
@@ -544,7 +904,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.352768+00:00"
+   "seen_at": "2026-12-13T05:22:31.670005+00:00"
   },
   {
    "site": "linkedin",
@@ -556,15 +916,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4498392722",
    "job_url_direct": null,
-   "description": "**Who we are?**\n\nGMG is a global well-being company retailing, distributing and manufacturing a portfolio of leading international and home-grown brands across sport, everyday goods, health and beauty, properties and logistics sectors. Under the ownership and management of the Baker family for over 45 years, GMG is a valued partner of choice for the world's most successful and respected brands in the well-being sector. Working across the Middle East, North Africa, and Asia, GMG has introduced more than 120 brands across 12 countries. These include notable home-grown brands such as Sun & Sand Sports, Dropkick, Supercare Pharmacy, Farm Fresh, Klassic, and international brands like Nike, Columbia, Converse, Timberland, Vans, Mama Sita's, and McCain.\n\n**About the Role**\n\nAt GMG, we are looking for an experienced and commercially driven Category Manager to lead and oversee the full lifecycle of category management within the Hygiene & Personal Care (HPC) category across our Everyday Goods division.\n\nThe successful candidate will be responsible for driving category growth, maximizing sales and profitability, and enhancing customer satisfaction through effective category planning, product assortment optimization, pricing strategies, and supplier management.\n\n**Key Responsibilities**\n\n* Develop and execute category strategies to drive sales growth, profitability, and market competitiveness.\n* Lead product assortment planning, pricing, promotional strategies, and portfolio optimization across the Hygiene & Personal Care category.\n* Analyze market trends, consumer insights, competitor activities, and category performance to identify growth opportunities.\n* Manage supplier relationships and lead commercial negotiations to secure optimal trading terms, product availability, and margins.\n* Oversee category financial performance, including budgeting, margin optimization, and cost control.\n* Partner with Marketing, Supply Chain, Finance, and Retail Operations teams to enhance category performance and customer engagement.\n* Optimize inventory levels, demand forecasting, and product availability.\n* Identify new product opportunities and emerging consumer trends within the HPC segment.\n* Lead, mentor, and develop team members to achieve commercial objectives and category KPIs.\n\n**What We Are Looking For**\n\n* Bachelor's degree in business administration, Marketing, or a related discipline.\n* Minimum of 8 years of experience in category management, including at least 3 years in a leadership role.\n* Strong experience within the grocery, supermarket, hypermarket, or FMCG retail industry.\n* Demonstrated experience managing Hygiene & Personal Care product categories.\n* Proven track record of driving category growth, sales performance, and profitability.\n* Strong commercial acumen with excellent supplier negotiation and relationship management skills.\n* Strong understanding of assortment planning, pricing, promotions, and inventory management.\n* Excellent analytical, communication, and stakeholder management skills.\n* Fluency in English; Arabic is an advantage.\n\nIf you are passionate about retail, commercially minded, and experienced in driving category growth within Hygiene & Personal Care, we would love to hear from you.\n\n*Join GMG and be part of our growing Everyday Goods business.*",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Retail",
-   "seen_at": "2026-12-12T04:56:09.347194+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.672133+00:00"
   },
   {
    "site": "linkedin",
@@ -576,7 +936,7 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4500648803",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -584,7 +944,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.347216+00:00"
+   "seen_at": "2026-12-13T05:22:31.666499+00:00"
   },
   {
    "site": "linkedin",
@@ -604,7 +964,7 @@
    "interval": null,
    "job_level": "mid-senior level",
    "company_industry": "Manufacturing",
-   "seen_at": "2026-12-12T04:56:09.353921+00:00"
+   "seen_at": "2026-12-13T05:22:31.673943+00:00"
   },
   {
    "site": "indeed",
@@ -624,7 +984,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.353089+00:00"
+   "seen_at": "2026-12-13T05:22:31.670393+00:00"
   },
   {
    "site": "indeed",
@@ -644,7 +1004,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": "Media News And Publishing",
-   "seen_at": "2026-12-12T04:56:09.351491+00:00"
+   "seen_at": "2026-12-13T05:22:31.669136+00:00"
   },
   {
    "site": "indeed",
@@ -664,7 +1024,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.352336+00:00"
+   "seen_at": "2026-12-13T05:22:31.669497+00:00"
   },
   {
    "site": "linkedin",
@@ -716,15 +1076,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4498731998",
    "job_url_direct": null,
-   "description": "**ABOUT HATTAN**\n\nHattan is a fragrance house founded in Abu Dhabi. Its name means gentle, steady rain. We work with world-class perfumers and credit each of them by name.\n\nHattan is preparing for a full relaunch, and our ambition is to take a UAE fragrance house to the world.\n\n**THE ROLE**\n\nAs Senior Marketing Manager, you will lead Hattan's marketing through the relaunch and beyond. You will report directly to the Founder and own the marketing plan, the budget and the results.\n\nHattan is a young house, and this is a chance to build its marketing function from the ground up, including planning, reporting and team processes. In the first year, the priority is to make Hattan's identity, voice and message clear in the UAE market.\n\nThe role calls for a well-rounded marketer with experience across brand, digital, PR, events and partnerships, not one specialism alone. In the early stage it is hands-on: you will do the work as well as direct it.\n\n**KEY RESPONSIBILITIES**\n\n* Define the brand's positioning, messaging and tone of voice\n* Develop the annual marketing plan and manage the marketing budget\n* Set up the marketing function's systems: planning, budgeting, reporting and ways of working\n* Lead the relaunch campaign and each new fragrance launch that follows\n* Oversee events, PR and influencer partnerships\n* Lead digital marketing, including setting targets and taking responsibility for performance across all digital channels\n* Recruit and develop the marketing team, and select and manage agency partners\n\n**REQUIREMENTS**\n\n* 6–12 years of marketing experience in fragrance, beauty or luxury\n* Proven experience leading a product launch or rebrand from start to finish\n* Experience building or developing a marketing function or team\n* Experience in the GCC market and a strong understanding of the Gulf consumer\n* A strong creative and aesthetic sense, shown in a portfolio of work you have led\n* Strong planning skills and confidence with budgets, data and performance metrics\n\n**WHAT WE OFFER**\n\n* Full ownership of the marketing function, with the authority to make decisions\n* A relaunch backed by a dedicated budget\n* The chance to shape and build your team from the first hire\n* A role that grows as the team grows\n\n**LOCATION**\n\nThis role is based full-time at our office in Abu Dhabi. We welcome applications from candidates outside the UAE who are willing to relocate.\n\n**HOW TO APPLY**\n\nPlease send your CV with a portfolio or links to campaigns and projects you have led.",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Retail Luxury Goods and Jewelry",
-   "seen_at": "2026-12-12T04:56:09.356480+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.673058+00:00"
   },
   {
    "site": "linkedin",
@@ -736,15 +1096,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4500694442",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "CHANEL continuously evolves in its search for perfection and the ultimate luxury client experience. In a demanding and constantly evolving context, as a true ambassador of the brand and guarantor of excellence in our CHANEL Fashion boutique, the Marketing Manager will be responsible for Client Marketing in order to increase knowledge and development of our clients. With strong ownership skills, he/she contributes to the excellence of the client experience and to the boutique’s influence both within the house and externally.\n  \n  \nEnthusiastic, organized and innovative he/she reports to the Boutique Director and works closely with the Fashion Advisor team, Sales Manager team and the Boutique Management and promotes collaboration and the successful achievement of results.\n  \n  \n**Your main responsibilities are:**\nIncreasing knowledge and developing our clients\n  \n  \n  \n\n* Set up and monitor client analysis on a regular basis.\n* Ensure the quality of the client database (capture, cleansing, extracting data).\n* Regularly report to Boutique Director on the results of the Marketing activity and the clients of the boutique as well as share knowledge on competitors, trends within the activity and clients and luxury retail in general.\n* Transform complex data into compelling PowerPoint reports and visual insights, while leveraging strategic thinking to drive clienteling objectives strategies.\n\nDeveloping marketing activities in the boutique\n  \n  \n  \n\n* Set the yearly CRM Objectives with the Boutique Director in coordination with the CRM & Digital team and implement action plans.\n* Follow the individual performance with each Fashion Advisor.\n* Share the CRM tools with the team and implement the appropriate guidelines.\n* Ensure the implementation and compliance with Boutique procedures.\n\nMonitoring and driving the client experience\n  \n  \n  \n\n* Ensure that the sales team understands and deploys the House's strategy being the Ultimate House of Luxury.\n* Support the Learning Manager and Boutique Director on ways to improve the Client Experience in the boutique and motivate the sales team towards the achievement of client experience.\n* Coordinate and follow up on client complaints and create the relevant action plan to improve service level where needed.\n* Organize and coordinate personalized services and experiences such as clients birthdays, clients gifts, events, fashion shows, local treatments and private appointments based on client segment and potential.\n* Initiate the improvement and launch of new in-store services and manages existing tools.\n\nSupporting events\n  \n  \n  \n\n* Be the main point of contact of the Fashion team Middle East and India for the orchestration of the organization of events in the Boutique.\n* Make a quantitative and qualitative follow-up of the feedback of client events.\n* Be the Ambassador of the Boutique to clients through a personalized welcome during client events, appointments and to external bodies in the luxury, retail and fashion sector.\n\n**You will bring:**\n\n* Significant experience in operational marketing, CRM and/or client experience projects preferably in fashion Retail or any other luxury environment\n* Deep understanding of the local market with fashion sensitivity\n* Leadership, strong communications skills and effective decisionmaker\n* Attention to details, ability to adapt combined with excellent analytical mindset and organizational skills\n* English is a must, Arabic is a plus\n\n**You are energised by:**\n\n* Coach and Mentor of sales team to motivate them in successful Marketing activity results\n* Drive of client experience excellence and client loyalty\n* Being an Ambassador and Role Model of the brand at all times",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.356502+00:00"
+   "job_level": "entry level",
+   "company_industry": "Retail and Retail Luxury Goods and Jewelry",
+   "seen_at": "2026-12-13T05:22:31.673233+00:00"
   },
   {
    "site": "linkedin",
@@ -756,15 +1116,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4499710820",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "**Our Global Structure**\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\n  \n  \nJoin us in our mission to transform the way people shop and eat, where impact, innovation and growth drive everything we do.\n  \n  \nSitting within Brand Marketing, our Social, Culture and Earned Media team connects people with Deliveroo through the moments, partnerships and experiences that matter most. We create marketing that people enjoy rather than endure, building long term brand equity, cultural relevance and brand love.\n  \n  \nWe're looking for a Social Marketing Manager to implement and localise Deliveroo's global social strategy in the UAE and Kuwait. You will own how that strategy shows up on social in both markets, balancing brand goals with the commercial needs of Restaurants, Grocery and Retail partners. You will run a clear monthly process with Marketing, Commercial, Design and our agency, so that content is planned early, prioritised fairly and delivered on time.\n  \n  \nThe role reports to the Head of Social / Influence and is based in Dubai.\n  \n  \n**Responsibilities**\n\n* Implement the global social strategy in the UAE and Kuwait, adapting it so that social supports brand equity, cultural relevance, consideration and engagement locally.\n* Own the monthly social plan across partner content, brand content and reactive content, within the agreed scope for each market.\n* Translate global and regional brand strategy into locally relevant Gulf ideas, formats and executions.\n* Keep a clear view of how content is shifting, such as fewer partner logos, less on screen promo text and more conversation led conten\n* Run the monthly cycle from brief intake to go live: intake closes on the 15th, slots are decided by the 22nd, the plan is built by the 24th and sign off happens before posting.\n* Act as the day to day link with Marketing, Commercial and Design, and lead the twice monthly Marketing and Social sync in a structured and inclusive way, one to check progress and one to review briefs and agree priorities.\n* Manage all requests through Asana. Make sure only prioritised requests from Marketing reach Social.\n* Review briefs for completeness within one working day.\n* Hold the line on slot limits for each vertical and the weekly stories allocation. Escalate trade offs rather than absorbing them.\n* Manage late and extra requests: confirm the requester's budget before work starts, plan the additional shoot day and add the content to the calendar with a live date.\n* Run the Slack channels for each market and for the region, so questions stay out of Asana and new requests stay out of Slack.\n* Brief and manage the content agency, including the two monthly shoot days, production timelines, approvals and quality.\n* Manage the agency retainer and the budgets for late and extra requests, tracking spend against the monthly scope and making sound financial decisions.\n* Manage the stories workflow with Design: brief, approval, design and publish, against an agreed lead time.\n* Oversee launch content for new partners, including the \"Welcome to Deliveroo\" behind the scenes series.\n* Work with Influencer and Earned Media colleagues so that creator and paid partner activity is joined up with brand social.\n* Oversee day to day running of the UAE and Kuwait channels and the content calendar.\n* Monitor Gulf culture, trends, platform behaviour and competitor activity, and identify moments Deliveroo can credibly join or lead, including reactive content.\n* Oversee community management across comments, DMs and mentions. This does not include customer service handling.\n* Maintain a tone of voice that works across both markets, working with the agency on any Arabic content.\n* Report monthly on share of voice, reach and engagement, with other social metrics as supporting context.\n* Turn performance data and community insights into clear learnings that shape the next month's plan, slot allocation and agency briefs.\n* Feed local insights and learnings back to the global Social, Culture and Earned Media team to help shape strategy, and share them with other markets.\n\n**Requirements**\n\n* 5+ years in social media, content strategy, brand marketing or a related discipline.\n* Advanced social media expertise across Instagram, TikTok, Snapchat and YouTube, with the judgement to adapt what works to the Gulf and to stay ahead of new trends and platform changes.\n* Deep understanding of UAE and Kuwait culture, internet behaviour, creators and communities.\n* Fluent English, written and spoken, with the ability to brief and review content for an Arabic speaking audience.\n* Proven experience adapting a global social strategy for local markets in a way that grows visibility, engagement and cultural relevance.\n* Experience managing agencies, production timelines and stakeholder approvals.\n* Strong understanding of business drivers and sound financial judgement, including preparing and managing budgets for agency work and additional requests.\n* Experience running a structured process across multiple stakeholders, including intake, prioritisation and clear ownership of decisions.\n* Strong commercial judgement, including comfort saying no to requests, explaining trade offs and linking extra work to budget.\n* Strong understanding of social metrics, especially share of voice, reach and engagement, and how to use them to improve future work.\n* High attention to detail in copy, publishing, approvals and reporting.\n* Strong communication and influencing skills: able to present complex ideas and proposals to large groups using clear, data led communication, and to flex style for senior stakeholders and department leadership.\n* Able to tackle moderately complex problems largely autonomously, making clear recommendations, knowing when analysis is good enough and weighing short term against long term trade offs.\n* A track record of delivering through blockers, setting clear goals, holding others to account and prioritising the right things at the right time.\n* A confident collaborator who leads live sessions in a structured way, is willing to disagree and take an independent view while working towards consensus, and fosters an inclusive team.\n* A self starter who is comfortable with constant change.\n\n**Why Deliveroo**\nOur mission is to transform the way you shop and eat, bringing the neighbourhood to your door by connecting consumers, restaurants, shops and riders.\n  \n  \nWe are transforming the way the world eats and shops by making access to food and products more convenient and enjoyable. We give people the opportunity to buy what they want, as they want it.\n  \n  \nWe are a technology driven company at the forefront of the fastest growing industry in the world. We are still a small team, making a very large impact, looking to answer some of the most interesting questions out there. We move fast, value autonomy, and we are always looking for new ideas.\n  \n  \n**Workplace & Benefits**\nAt Deliveroo we know that people are the heart of the business and we prioritise their welfare. Benefits differ by country, but we offer many benefits in areas including healthcare, well being, parental leave, pensions, and generous annual leave allowances, including time off to support a charitable cause of your choice.\n  \n  \nBenefits are country specific, please ask your recruiter for more information.\n  \n  \n**Diversity, Equity and Inclusion**\nAt Deliveroo, we know that a great workplace reflects the world around us and that true diversity and inclusion make us stronger, more creative, and better at what we do. We’re committed to fostering an environment where everyone can do their best work and feel they belong.\n  \n  \nWe believe in equality of opportunity and welcome candidates from all backgrounds regardless of age, gend",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.356531+00:00"
+   "job_level": "mid-senior level",
+   "company_industry": "Software Development",
+   "seen_at": "2026-12-13T05:22:31.673662+00:00"
   },
   {
    "site": "linkedin",
@@ -776,7 +1136,7 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4500667788",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -784,7 +1144,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-11T05:02:59.913912+00:00"
+   "seen_at": "2026-12-13T05:22:31.673960+00:00"
   },
   {
    "site": "linkedin",
@@ -816,15 +1176,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4499690520",
    "job_url_direct": null,
-   "description": "**Elite HR Consultancy is Hiring Marketing Manager | Abu Dhabi, UAE**\n\n**On behalf of one of our clients,**\nwe are looking for an experienced and results-driven Marketing Manager to lead the marketing function for a diversified business group operating across Real Estate & Contracting, Fire Safety & Firefighting Solutions, and a SaaS Technology Platform.\n\n**Location:**\nUAE\n\n**Salary:**\nAED 15,000–25,000 per month (depending on experience)\n\n**Experience:**\n5–6+ Years\n\n**Employment Type:**\nFull-Time\n\n**Languages:**\nEnglish required; Arabic is an advantage\n\n**Key Responsibilities**\n\n* Develop and execute marketing strategies across multiple business divisions.\n* Build and lead the marketing department, including hiring and managing internal teams, agencies, and freelancers.\n* Drive B2B lead generation through Google Ads, Meta Ads, LinkedIn, SEO, email marketing, and other digital channels.\n* Oversee SEO, website optimization, social media, content marketing, and brand positioning.\n* Manage paid advertising campaigns, marketing budgets, and performance optimization.\n* Drive SaaS platform growth through app acquisition, installs, user onboarding, and engagement campaigns.\n* Implement CRM systems, lead funnels, marketing automation, and tracking processes.\n* Monitor KPIs, conversion rates, cost per lead, campaign performance, and ROI.\n* Work closely with sales and management teams to generate qualified business opportunities.\n\n**Requirements**\n\n* 5–6+ years of proven marketing experience, preferably in B2B, real estate, construction, facilities management, fire safety, or SaaS.\n* Strong expertise in digital marketing, SEO, Google Ads, Meta Ads, LinkedIn marketing, and B2B lead generation.\n* Proven experience managing marketing budgets, campaigns, and performance analytics.\n* Experience building and managing marketing teams and external vendors.\n* Knowledge of CRM platforms, marketing automation, GA4, Google Tag Manager, and reporting dashboards.\n* SaaS marketing, app acquisition, and B2B onboarding experience is highly desirable.\n* UAE/GCC market experience preferred.\n* Strong leadership, communication, and strategic planning skills.\n\n**Interested candidates:**\nPlease share your updated CV highlighting relevant industry experience, key marketing achievements, and team management exposure - : https://wa.me/971551226879\n\nwww.elitehrconsultancy.com",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Staffing and Recruiting",
-   "seen_at": "2026-12-11T05:02:59.913974+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.673971+00:00"
   },
   {
    "site": "linkedin",
@@ -844,7 +1204,7 @@
    "interval": null,
    "job_level": "mid-senior level",
    "company_industry": "Events Services",
-   "seen_at": "2026-12-11T05:02:59.914055+00:00"
+   "seen_at": "2026-12-13T05:22:31.674152+00:00"
   },
   {
    "site": "linkedin",
@@ -856,15 +1216,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4498707291",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "**JOB PURPOSE:**\n\nAs Marketing Manager, you’ll turn event strategy into campaigns that give exhibitors, delegates and visitors a reason to take part. You’ll own the planning and delivery of campaigns for your events, combining proven channels with fresh ideas and using performance data to improve results. Working closely with sales, conference production and key partners, you’ll bring each event’s story to life and help grow its audience and commercial impact.\n\n**KEY ACCOUNTABILITIES:**\n\n* Deliver a drop schedule of marketing activities against the event marketing plan engaging all key event audiences.\n* Drive, track and report all data engagement from across the event’s multi-channel campaign.\n* Coordination and direction with social media, PR and design agencies to meet the activities of the marketing drop schedule.\n* Weekly inputs into the marketing budget based on marketing channel investments.\n* Use the full marketing mix to promote the exhibition and conferences in accordance with the marketing strategy from utilising below and above the line mediums including email, direct mail, PR, fax, social media, outdoor advertising, online advertising, trade and daily advertising, SMS, website, radio, search engine marketing and TV.\n* Manage the clean, verification and build of the show database\n* Negotiate barter details with appropriate media partners and associations\n* Ensure show websites are fully up to date with latest information. Manage the integration of any third-party modules (e.g. floorplanner, show APP, etc.) between suppliers.\n* Utilise and manage digital tools (i.e. App, survey tool) to enhance campaigns.\n* Coordinate the design, production and mail of all marketing collateral, including sales brochures, conference brochures, visitor tickets, post-cards, top line report, post-show report, print advertisements, web banners/emails, etc.\n* Manage PPC campaign, with support of Digital Marketing Executive – review results and make recommendations.\n* Provide onsite support to ensure the smooth running of marketing related activity (i.e. registration, press office, research, placement of branding and materials; sales stand).\n\n**QUALIFICATIONS, EXPERIENCE, & SKILLS:**\n\n**Minimum Qualifications and Knowledge:**\nMarketing qualification is advantageous.\n\n**Minimum Experience:**\n2+ years in mid manager level marketing, but not strictly in event marketing\n\n**Job-Specific Skills:**\n\n• Strategy creation and critical path analysis\n\n• Experience in the use of databases in both mass and targeted direct marketing campaigns\n\n• Experience managing the production of mobile apps and online registration systems\n\n• People management\n\n• Website user experience\n\n• Budget management, including budgetary responsibility for decision making relating to a wide variety of potential marketing channels\n\n• Strong knowledge of MS Office Suite, including: MS Word, Outlook, and Excel\n\n• Excellent interpersonal skills and the ability to effectively communicate with and relate to all levels both within and outside the organisation\n\n• Excellent negotiation and relationship building skills\n\n• Strong attention to detail\n\n• Experience using an email service supplier (ESP) including setting up HTML & plain text emails\n\n**Behavioural Competencies:**\n\n• Good leadership skills\n\n• Practice good time management\n\n• Be trustworthy, professional and reliable\n\n• Demonstrate good teamwork with co-workers/peers\n\n**dmg events is an equal opportunity employer. If you have not had feedback from us within 14 days, please consider your application as unsuccessful for this round.**",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-11T05:02:59.914065+00:00"
+   "job_level": "mid-senior level",
+   "company_industry": "Events Services",
+   "seen_at": "2026-12-13T05:22:31.674333+00:00"
   },
   {
    "site": "linkedin",
@@ -884,7 +1244,7 @@
    "interval": null,
    "job_level": "associate",
    "company_industry": "Retail",
-   "seen_at": "2026-12-12T04:56:09.359054+00:00"
+   "seen_at": "2026-12-13T05:22:31.675301+00:00"
   },
   {
    "site": "linkedin",
@@ -904,7 +1264,7 @@
    "interval": null,
    "job_level": "entry level",
    "company_industry": "Staffing and Recruiting",
-   "seen_at": "2026-12-11T05:02:59.915566+00:00"
+   "seen_at": "2026-12-13T05:22:31.680117+00:00"
   },
   {
    "site": "linkedin",
@@ -916,15 +1276,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4498377865",
    "job_url_direct": null,
-   "description": "**Company Description**\nToy Triangle LLC is a leading toy distributor in the GCC region, holding a strong market position since 1991. The company focuses on innovative, high-quality toys that reflect global trends and promote beneficial play, imagination, and character-building for children. With a robust portfolio of international brands, Toy Triangle invests continuously in products and supply chain capabilities to deliver the right toys at the right time. Its regional warehouses and wide sales and distribution network support partnerships with suppliers, retailers, and major projects such as EXPO 2020 in Dubai. A dedicated team across strategic GCC cities drives the company’s vision to lead and accelerate the future growth of the regional toy industry.\n\n**Role Description**\nThe Trade Marketing Executive is a full-time, on-site role based in Riyadh. This position is responsible for planning and executing trade marketing activities to support brand visibility and sales performance across retail channels. Day-to-day tasks include developing and implementing trade marketing plans, coordinating promotions and in-store activations, and ensuring consistent brand presentation in line with company guidelines. The role involves analyzing market and sales data, monitoring competitor activities, and preparing reports and recommendations for commercial teams. The Trade Marketing Executive will collaborate closely with sales, marketing, supply chain, and external partners to optimize point-of-sale materials, manage budgets, and support product launches and campaigns.\n\n**Qualifications**\n\n* Strong market planning and trade marketing skills, with experience in developing and executing channel and retail strategies.\n* Solid analytical skills to interpret market data, sales performance, and consumer insights for actionable recommendations.\n* Effective communication skills to collaborate with internal teams, external partners, and retail stakeholders.\n* Background in sales & marketing, preferably within FMCG, toys, or consumer goods, with understanding of retail\n* Proficiency in MS Office (especially Excel and PowerPoint) and familiarity with reporting tools.\n* Ability to work on-site in Riyadh, manage multiple projects, and meet deadlines in a fast-paced environment.\n* Experience with GCC markets, trade promotions, and merchandising practices is an advantage.",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Wholesale",
-   "seen_at": "2026-12-12T04:56:09.362723+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.679996+00:00"
   },
   {
    "site": "linkedin",
@@ -936,7 +1296,7 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4500852465",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -944,7 +1304,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.362741+00:00"
+   "seen_at": "2026-12-13T05:22:31.680267+00:00"
   },
   {
    "site": "linkedin",
@@ -956,7 +1316,7 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4498707776",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -964,7 +1324,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.363594+00:00"
+   "seen_at": "2026-12-13T05:22:31.679714+00:00"
   },
   {
    "site": "linkedin",
@@ -996,15 +1356,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4498753328",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "**أخصائي / أخصائية تسويق – حمص ريفي (جدة)**\n\nحمص ريفي سلسلة مطاعم سعودية تقدم الأكلات الشعبية منذ أكثر من 20 عامًا، ولها فروع في جدة ومكة المكرمة والمدينة المنورة. نبحث عن أخصائي / أخصائية تسويق بمهارات متنوعة للعمل على مختلف مهام قسم التسويق، من الفكرة والتصميم إلى إطلاق الحملة وقياس نتائجها\n\n**المهام**\n\n* إدارة حسابات التواصل الاجتماعي وإعداد تقويم المحتوى\n* كتابة المحتوى وتصوير وإنتاج الفيديوهات القصيرة\n* إطلاق وإدارة الحملات المدفوعة على سناب شات وتيك توك وإنستقرام وقوقل\n* متابعة نتائج الحملات والميزانيات واقتراح التحسينات\n* تصميم المنشورات والعروض والمواد الإعلانية للفروع\n* استخدام أدوات الذكاء الاصطناعي في المحتوى والتصميم وتحليل النتائج\n* المساندة في مهام التسويق الأخرى حسب احتياج القسم\n\n**المتطلبات**\n\n* بكالوريوس في التسويق\n* خبرة لا تقل عن 3 سنوات في التسويق\n* خبرة عملية في إدارة الحملات المدفوعة وحسابات التواصل الاجتماعي\n* إجادة استخدام أدوات الذكاء الاصطناعي في التسويق والتصميم\n* إجادة التصميم على برنامج كانفا\n* القدرة على إدارة مهام متنوعة في وقت واحد\n\n**يفضل**\n\n* خبرة سابقة في قطاع المطاعم والأغذية\n* معرفة ببرامج أدوبي مثل فوتوشوب وإليستريتور\n\n**تفاصيل الوظيفة**\n\n* دوام كامل، حضوري في جدة\n* الراتب: من 6,000 إلى 7,500 ريال شهريًا\n\n**التقديم**\n\nيرجى التقديم عبر لينكدإن وإرفاق السيرة الذاتية مع رابط نماذج من الأعمال السابقة (تصاميم، محتوى، حملات)\n\n**Marketing Specialist – Hummus Refi (Jeddah)**\n\nHummus Refi is a Saudi restaurant chain that has served traditional food for more than 20 years, with branches in Jeddah, Makkah and Madinah. We are looking for a versatile Marketing Specialist to work across the marketing department, from idea and design to campaign launch and results.\n\n**Responsibilities**\n\n* Manage social media accounts and the content calendar.\n* Write content, and shoot and produce short videos.\n* Launch and manage paid campaigns on Snapchat, TikTok, Instagram and Google.\n* Track campaign results and budgets, and recommend improvements.\n* Design posts, offers and promotional materials for the branches.\n* Use AI tools for content, design and performance analysis.\n* Support other marketing tasks as the department needs.\n\n**Requirements**\n\n* Bachelor's degree in Marketing.\n* At least 3 years of marketing experience.\n* Hands-on experience with paid campaigns and social media management.\n* Strong use of AI tools in marketing and design.\n* Strong Canva design skills.\n* Ability to handle varied tasks at the same time.\n\n**Preferred**\n\n* Previous experience in restaurants or food and beverage.\n* Knowledge of Adobe tools such as Photoshop and Illustrator.\n\n**Job details**\n\n* Full-time, on-site in Jeddah.\n* Salary: SAR 6,000 to 7,500 per month.\n\n**How to apply**\n\nApply through LinkedIn with your CV and a link to samples of your work (designs, content, campaigns).",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-11T05:02:59.915607+00:00"
+   "job_level": "entry level",
+   "company_industry": "Restaurants",
+   "seen_at": "2026-12-13T05:22:31.680249+00:00"
   },
   {
    "site": "linkedin",
@@ -1036,7 +1396,7 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4500809542",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -1044,7 +1404,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.363576+00:00"
+   "seen_at": "2026-12-13T05:22:31.679697+00:00"
   },
   {
    "site": "linkedin",
@@ -1056,7 +1416,7 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4500819023",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -1064,7 +1424,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.361267+00:00"
+   "seen_at": "2026-12-13T05:22:31.677328+00:00"
   },
   {
    "site": "linkedin",
@@ -1096,15 +1456,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4500653815",
    "job_url_direct": null,
-   "description": "The Senior Marketing Specialist supports the development, implementation, monitoring, and evaluation of marketing and communications strategies to fully support the objectives of the business, maximizing exposure to local and international audiences.\n\n**Key Responsibilities:**\n\n* Support the development and delivery of the marketing strategy for QC+ business units, with a particular focus on in-house F&B operations, e-commerce, and retail activity.\n* Develop and implement plans to ensure that the QC+ marketing strategy is successfully implemented by working closely with the QM marcomms function and key stakeholders in other QC+ and QM departments.\n* Develop initiatives and programs to strengthen the brand value and reach of QC+ businesses (e.g., QC+ Gift Shop, IDAM by Alain Ducasse, Cass Art Qatar, etc.) and effectively drive increased revenues, working closely with the QM marcomms function to achieve positive outcomes.\n* Develop and implement cross-channel digital marketing activity (incorporating SEM, SEO, social media, email marketing, etc.).\n* Develop cross-platform advertising and promotional campaigns, ensuring compatibility with public relations efforts, obtaining required approvals for all advertising activity.\n* Support the Head of Marketing & Communications with the development of marketing and communication budgets.\n* Maximize use of targeted market information, including customer profile, behavior, and yield data, for the planning and evaluation of marketing and communications activity.\n* Support the conduct of periodic analysis of the marketplace to evaluate market environment, audience groups and competitor offerings, recommending adaptations to QC+ communications accordingly.\n* Develop and maintain strong relationships with QM marketing and PR focal points, museum and exhibitions department management, QM IT, and QM audience engagement functions.\n* Conduct analysis of the results of marketing activity in order to gauge “return on investment” (where possible to evaluate a quantitative ROI) and identify learnings to improve future marketing activity.\n\n**Social Media:**\n\n* Develop and execute a comprehensive social media strategy that aligns with the company's overall marketing objectives.\n* Assist in the development and maintenance of a structured calendar of marketing and communication activities.\n* Ensure that content for social media channels is posted in a timely manner and that consumer reactions to posts/promotions are monitored.\n* Monitor and report on social media performance metrics and use data to continually refine and improve the company’s social media strategy.\n\n**Content creation:**\n\n* Develop content and materials in support of QC+ marketing and communication activity including, but not limited to, content for social media, media kits, content for websites related to QC+ business etc.\n* Maximize use of targeted market information, including customer profile, behaviour and yield data, for the planning and evaluation of marketing and communications activity.\n\n**Qualifications:**\n\n* Degree in Marketing/PR or relevant discipline\n* At least 6 years of experience in marketing or relevant position\n* Well-developed computing skills including the understanding of relevant IT products and software (Microsoft Office, Word, Excel, PowerPoint)\n\n**Key Attributes:**\n\n* Fluent in English (oral and written); Arabic and/or other language is a plus\n* PR and marketing skills – demonstrated entrepreneurial ability to grow business and drive revenue generation\n* Ability to conduct (market) research\n* Excellent visual, oral and written communication skills\n* Experience of brand development and brand management\n* Experience of creative content development and use of visualization software\n* Technical skills around video, audio and digital content creation\n* Knowledge of cross channel and cross platform tools\n* Familiar with SEM strategies and SEM integration\n* Actionable knowledge of SEO, social media, email and mobile marketing\n* Understanding of digital and UX design\n* Testing and analytical techniques, using analytics tools\n* Knowledge of cross-platform ad buying\n* Project management skills\n* Knowledge of content management systems\n* Understanding of content strategy\n* Ability to build relationships within and across functions, balance individual and team goals respects others and value different perspectives",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": "not applicable",
-   "company_industry": "Museums",
-   "seen_at": "2026-12-12T04:56:09.364243+00:00"
+   "job_level": null,
+   "company_industry": null,
+   "seen_at": "2026-12-13T05:22:31.680559+00:00"
   },
   {
    "site": "linkedin",
@@ -1136,7 +1496,7 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4498388747",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -1144,7 +1504,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.365579+00:00"
+   "seen_at": "2026-12-13T05:22:31.680621+00:00"
   },
   {
    "site": "linkedin",
@@ -1156,15 +1516,15 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4499702114",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "At Genius we are hiring for a role of Category Manager with a leading Luxury retail\n\nLocation Dubai\n\nKey Responsibilities\n\nCommercial and Account Management\n\n- Support management of duty-free accounts across GCC airports , onboard sales and corporate sales for airport authorities and regional airlines.\n\n- Manage onboard sales accounts including listings, assortments, pricing, and promotions.\n\n- Assist in achieving sales targets, budgets, and KPIs by account, brand, and channel.\n\n- Prepare sales forecasts, order plans, and stock replenishment in coordination with head office brand team and logistic center.\n\n- Monitor sell-through, inventory levels, and ageing stock, and propose corrective actions.\n\nBrand Representation and Trade Marketing\n\n- Represent international watch brands to Travel retail partners in line with brand guidelines.\n\n- Implement brand activations, launches, visual merchandising, and promotional campaigns across all regional duty-free accounts.\n\n- Coordinate with HO brand team on marketing calendars, training, and retail assets.\n\n- Ensure correct pricing, display, and brand presentation across all points of sale.\n\nRetail Operations and Training\n\n- Conduct regular market visits to GCC airports and partner locations to audit execution, stock, and service standards.\n\n- Train and coach retail staff, sales advisors on product knowledge, brand story, and selling techniques.\n\n- Support recruitment, onboarding, and performance monitoring of brand promoters and front-line sales staff.\n\nReporting and Analysis\n\n- Supervise the preparation of Purchase orders and follow up on issuance of LPO’s.\n\n- Prepare weekly and monthly sales reports, market intelligence, competitor activity, and pricing analysis.\n\n- Track promotional ROI, new launch performance, and account profitability.\n\n- Maintain accurate account records, contracts, listings, and compliance documentation.\n\nRequirements\n\nExperience\n\n- 3-5 years’ experience in travel retail, duty-free, luxury retail, or FMCG / watches and jewelry.\n\n- Experience servicing GCC duty-free operators and / or airline onboard retail is strongly preferred.\n\n- Understanding of travel retail commercial terms, consignment, and Free zone stock operations.\n\nSkills\n\n- Strong commercial acumen, negotiation, and relationship management skills.\n\n- Excellent presentation, communication, and stakeholder management skills.\n\n- Strong analytical skills with proficiency in Excel and sales reporting tools.\n\n- Ability to manage multiple brands, accounts, and markets simultaneously.\n\n- Willingness to travel frequently across GCC .\n\nEducation and Languages\n\n- Bachelor’s degree in business, Marketing, or related field.\n\n- Fluency in English is essential. Arabic, Hindi, French, or other GCC-relevant languages are an advantage.",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
    "currency": null,
    "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.353939+00:00"
+   "job_level": "mid-senior level",
+   "company_industry": "Staffing and Recruiting",
+   "seen_at": "2026-12-13T05:22:31.671059+00:00"
   },
   {
    "site": "linkedin",
@@ -1198,7 +1558,7 @@
    "date_posted": "2026-12-10",
    "job_url": "https://www.linkedin.com/jobs/view/4500655932",
    "job_url_direct": null,
-   "description": "nan",
+   "description": "",
    "emails": [],
    "min_amount": null,
    "max_amount": null,
@@ -1206,7 +1566,7 @@
    "interval": null,
    "job_level": null,
    "company_industry": null,
-   "seen_at": "2026-12-12T04:56:09.361377+00:00"
+   "seen_at": "2026-12-13T05:22:31.677442+00:00"
   },
   {
    "site": "indeed",
@@ -4119,28 +4479,6 @@
    "seen_at": "2026-12-08T04:30:19.956799+00:00"
   },
   {
-   "site": "indeed",
-   "title": "Sales & Brand Partnerships - Films, OTT & TV - Bengaluru",
-   "company": "SkyBlue Media",
-   "location": "Dubai, DU, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-05",
-   "job_url": "https://ae.indeed.com/viewjob?jk=14ce8e639f12b824",
-   "job_url_direct": "https://careers.skybluegroup.com/jobs/8845302-sales-brand-partnerships-films-ott-tv-bengaluru",
-   "description": "**Sales and Brand Partnerships is a work from office opportunity, in Bengaluru handling the South India Market. This is a 5 Days working, Monday to Friday, 10:00 am to 7:00 pm.**\n\n**The top budget for this role is UPTO 15 LPA + PLI + Sales Commissions, please apply accordingly.**\n\nThis is a full-time opportunity where you will work representing SkyBlue Cinematix, supporting in-film and out-of-film brand integrations, product placements (PPL), brand associations, and sponsorships across a diverse slate of films.\n\nWe are looking for professionals who bring experience from media houses, advertising agencies, or similar environments, with a strong background in sales, brand partnerships, or business development—particularly in media sales, branded content, or advertising across TV, OTT, or digital platforms.\n\nThe ideal candidate will have:\n\n* Strong local relationships with brands and agencies\n* The ability to independently drive partnerships and revenue\n* An entrepreneurial mindset with the capability to build and scale local business operations\n\nIf this sounds like you, we would love to hear from you. Please apply and explore this exciting opportunity with us.\n\n**About SkyBlue Media Group**\n\nWe are an international media company with operations across Malaysia, Dubai, and India, specializing in creating impactful brand experiences across diverse media platforms. Over the past 15+ years, we have established a strong reputation for innovation, scale, and effectiveness in the OOH and entertainment marketing space.\n\nOur Markets & Expertise\n\n* **Malaysia – OOH Media Leadership**  \n  With over 15 years of experience, we are one of Malaysia’s leading OOH media companies, offering a nationwide portfolio of outdoor and transit advertising formats. Our strong partnerships in cinema, retail, and outdoor environments ensure unmatched visibility and brand recall.\n* **Dubai – Transit Media Exclusivity**  \n  Through SB Mobility Media LLC, we hold the exclusive 5-year rights from Dubai’s Roads & Transport Authority (RTA) to manage bus and transit media. This includes bus exteriors, shelters, stations, and MUPIs, making us a leading player in transit advertising across the UAE.\n* **India – Entertainment & Content Integrations**  \n  Expanding into the world’s largest film and OTT markets, we are establishing our Mumbai-based operations focused on in-film brand integrations, OTT partnerships, and branded entertainment solutions. Supported by our AI-driven placement and analytics platform, we connect brands with audiences through story-driven content integrations that deliver measurable impact.\n\nTo know more about us our websites at - https://www.skybluemedia.my/ I https://skybluemedia.ae/\n\n**Role Overview**\n\nIf you’ve ever seen your favourite superstar sipping a cola, speaking on a phone, or enjoying a snack on screen — know that it wasn’t by chance, it was by choice. Your choice. You were the one instrumental in making sure the talent showcased the brand, and in closing the deal that brought that brand into the heart of the story.\n\nAt Sky Blue Media, we believe in creating these moments with purpose. As Sales, Business Development & Brand Partnerships resource, you will play a decisive role in shaping how brands appear in films and beyond. This is where business development meets creativity — forging partnerships with production houses, agencies, and brands to deliver integrations that are impactful, seamless, and memorable.\n\n**Key Responsibilities**\n\n* Map your market (South India) for various brands, and their agencies.\n* Understand brand’s positing and upcoming campaigns.\n* Identify and develop **new business opportunities** for in-film brand integrations, co-branded promotions, and other media alliances.\n* Build and maintain long-term relationships with various **brand’s top management and their agency’s SPOCS.**\n* Understand the film project, its scope, nuances, star casts, its plot and films setup (Theatrical films, OTT projects or TV serials)\n* Conceptualize creative **brand solutions** aligned with film storylines and target audiences.\n* Regularly and diligently, stay connected with brands and agencies to pitch **SkyBlue Cinematix** and the projects.\n* Collaborate with internal teams to **create and pitch compelling proposals, presentations**, and case studies.\n* Work closely with media planning and buying teams to align integrations with larger campaign strategies.\n* **Negotiate and finalize deals** ensuring win-win outcomes for both brand and production stakeholders.\n* Stay updated with industry trends, film releases, OTT content pipelines, and brand marketing calendars.\n* Coordinate with creative and content teams to ensure smooth delivery of brand integrations and campaigns.\n* **Track performance metrics, prepare post-integration reports**, and ensure client satisfaction and retention.\n* **Conceptualize and pitch** bold, customized partnership models that fuse brand storytelling with cinematic moments.\n* Collaborate with internal creative, marketing, legal, and production experts to deliver seamless, integrated experiences on and off screen.\n* Track the pulse of entertainment trends, OTT innovation, and consumer engagement formats to keep our offerings unmatched.\n* Work with internal teams (e.g., creative, marketing, sales) to develop and execute joint campaigns and create co-branded marketing materials.\n\n**Ideal Profile**\n\n* **3 years plus** of proven success in business development, sales, brand partnerships, brand solutions or strategic partnerships within media, entertainment, or advertising.\n* A deal-closer with a track-record of securing multi-crore, multi-film/franchise partnerships.\n* Deep relationships with Brand managers, agencies, and production houses — your phonebook is an industry goldmine.\n* Independent hustler who thrives on accountability, targets, and creating impact.\n* Exceptional communication, presentation, and relationship-building skills that inspire confidence and excitement.\n* MBA/PG in Marketing, Media, or Business preferred.\n\n**Why Join Us?**\n\nThis is an exciting opportunity to grow your skills and make a significant contribution to our team. You'll work in a supportive and collaborative environment that values creativity and professional development.\n\n*In-case you are not actively scouting for opportunities, feel free to share this Job Description within your professional network, someone in need may benefit from it. Candidates can write back with their updated resume at* *careers@skybluegroup.com**.*",
-   "emails": [
-    "careers@skybluegroup.com"
-   ],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.601189+00:00"
-  },
-  {
    "site": "linkedin",
    "title": "Retail Marketing Specialist",
    "company": "SM BROS GROUP",
@@ -4159,86 +4497,6 @@
    "job_level": null,
    "company_industry": null,
    "seen_at": "2026-12-08T04:30:19.957513+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Creative & Innovation Lead",
-   "company": "Aimstyle | Branding Agency in Dubai",
-   "location": "Dubai, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-05",
-   "job_url": "https://www.linkedin.com/jobs/view/4498908163",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.602389+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Marketing Specialist",
-   "company": "Gensler",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-05",
-   "job_url": "https://www.linkedin.com/jobs/view/4498828790",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.602398+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Field Marketing Specialist",
-   "company": "Jumeirah Development",
-   "location": "Abu Dhabi Emirate, United Arab Emirates",
-   "country": "UAE",
-   "city": "Abu Dhabi Emirate",
-   "date_posted": "2026-12-05",
-   "job_url": "https://www.linkedin.com/jobs/view/4497591888",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.605605+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Marketing Specialist",
-   "company": "Ingram Micro Saudi Arabia",
-   "location": "Riyadh Region",
-   "country": "KSA",
-   "city": "Riyadh Region",
-   "date_posted": "2026-12-05",
-   "job_url": "https://www.linkedin.com/jobs/view/4464520420",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.608211+00:00"
   },
   {
    "site": "linkedin",
@@ -4362,26 +4620,6 @@
   },
   {
    "site": "linkedin",
-   "title": "Marketing Lead",
-   "company": "Flowers.ae",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-04",
-   "job_url": "https://www.linkedin.com/jobs/view/4495761879",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.606328+00:00"
-  },
-  {
-   "site": "linkedin",
    "title": "Marketing Manager",
    "company": "Hilton",
    "location": "Dubai, Dubai, United Arab Emirates",
@@ -4482,26 +4720,6 @@
   },
   {
    "site": "linkedin",
-   "title": "Marketing Manager",
-   "company": "Ezee Workers Employment Services Center",
-   "location": "Dubai, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-04",
-   "job_url": "https://www.linkedin.com/jobs/view/4496119284",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.605426+00:00"
-  },
-  {
-   "site": "linkedin",
    "title": "Marketing Lead",
    "company": "Cyberg Digital Media",
    "location": "Dubai, Dubai, United Arab Emirates",
@@ -4542,26 +4760,6 @@
   },
   {
    "site": "indeed",
-   "title": "Brand & Creative Marketing Manager",
-   "company": "METROMAX Real Estate Consulting",
-   "location": "Dubai, DU, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-04",
-   "job_url": "https://ae.indeed.com/viewjob?jk=93668bde81ed3ba1",
-   "job_url_direct": null,
-   "description": "About the Role\n\nMETROMAX REAL ESTATE CONSULTING is looking for a creative, hands-on Brand & Creative Marketing Manager who can take complete ownership of the company’s branding, creative direction and content execution.\n\nThe ideal candidate should have strong design skills, technical knowledge of creative tools and the ability to independently conceptualize, create and execute branding and marketing content across digital and offline platforms.\n\nKey Responsibilities\n\n\\* Take ownership of the company’s overall brand identity, positioning and visual consistency.\n\n\\* Conceptualize, design and execute creative content for social media, website, campaigns and corporate communication.\n\n\\* Create high-quality graphics, carousels, reels, videos, presentations, brochures and marketing collaterals.\n\n\\* Manage content planning, creation, editing and publishing across social media platforms.\n\n\\* Lead creative direction for photography, videography, campaigns, property launches and corporate events.\n\n\\* Plan and execute PR activities, media outreach, press releases and brand collaborations.\n\n\\* Ensure consistent brand communication across all marketing channels and touchpoints.\n\n\\* Coordinate with external agencies, vendors and creative partners whenever required.\n\nCandidate Profile\n\n\\* 4–6 years of experience in branding, creative marketing, design or content creation.\n\n\\* Strong hands-on expertise in Canva, Adobe Creative Suite (Photoshop, Illustrator, Premiere Pro) and video editing tools such as CapCut.\n\n\\* Good understanding of graphic design, visual storytelling, typography, layouts and brand aesthetics.\n\n\\* Ability to independently create and execute high-quality marketing and branding content.\n\n\\* Strong creative thinking, communication and project management skills.\n\n\\* Experience in real estate or luxury branding will be an advantage.\n\n\\* UAE market and media understanding is preferred.\n\nWhat We Are Looking For\n\nA hands-on creative professional who can own the METROMAX brand end-to-end, from conceptualizing ideas and creating designs to executing content and maintaining a strong, consistent brand presence. We are looking for someone who can both think creatively and execute independently, rather than someone who only manages agencies or delegates creative work.\n\nPay: AED4,000.00 - AED7,000.00 per month\n\nWork Location: In person",
-   "emails": [],
-   "min_amount": 4000.0,
-   "max_amount": 7000.0,
-   "currency": "AED",
-   "interval": "monthly",
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.601286+00:00"
-  },
-  {
-   "site": "indeed",
    "title": "Assistant Marketing Manager",
    "company": "Hilton",
    "location": "Dubai, DU, United Arab Emirates",
@@ -4579,28 +4777,6 @@
    "job_level": null,
    "company_industry": null,
    "seen_at": "2026-12-07T04:42:48.460981+00:00"
-  },
-  {
-   "site": "indeed",
-   "title": "Marketing Manager",
-   "company": "Jet Horizon Properties L.L.C",
-   "location": "Dubai, DU, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-04",
-   "job_url": "https://ae.indeed.com/viewjob?jk=d3fedac5e912ffcd",
-   "job_url_direct": null,
-   "description": "Marketing Manager\n\n**Company:** Jet Horizon Properties  \n**Location:** Dubai, UAE (on-site)  \n**Job type:** Full-time\n\n**About us**  \nJet Horizon Properties is a fast-growing Dubai luxury real estate company. We're looking for an all-round Marketing Manager who understands every part of marketing, from strategy to content, video, design and social media. You will report directly to the CEO and lead the whole marketing function.\n\n**Your responsibilities**\n\n*Strategy and planning*\n\n* Build and run the annual marketing plan, content calendar and budget.\n* Plan and lead project launches, exhibitions and events.\n* Track ROI, cost per lead and conversion, and report to senior management.\n\n*Content and social media*\n\n* Own the content strategy across Instagram, TikTok, Snapchat, LinkedIn, YouTube and Facebook.\n* Direct copywriting in English and Arabic, from captions and scripts to brochures and website content.\n* Grow the brand's reach, engagement and following.\n\n*Video and graphic design*\n\n* Direct video production: concepts, scripts, shooting, editing, Reels and project walkthroughs.\n* Oversee graphic design: brand identity, ads, brochures, banners and presentations.\n* Review all creative work for quality and brand consistency before it goes out.\n\n*Performance and digital marketing*\n\n* Manage paid campaigns on Meta, Google, TikTok and Snapchat, and property portals (Bayut, Property Finder, Dubizzle).\n* Lead SEO and website performance to bring in more qualified leads.\n* Work with the sales team to improve lead quality.\n\n*Team and compliance*\n\n* Lead and develop the team: designers, content creators, videographers, SEO and media buyers.\n* Manage agencies and vendors.\n* Make sure all marketing complies with RERA/DLD advertising regulations.\n\n**Requirements**\n\n* 5+ years in marketing, including at least 3 years in UAE real estate.\n* At least 2 years managing a marketing team.\n* Strong hands-on knowledge of content creation, video production, graphic design and social media. You can do it, review it and guide the team.\n* Proven results in digital advertising and lead generation.\n* Experience with design and editing tools (Canva, Adobe Photoshop/Illustrator, Premiere Pro or CapCut) is a strong plus.\n* Knowledge of CRM and analytics tools (HubSpot, Zoho, Google Analytics, Meta Business Suite).\n* Excellent English; Arabic is a plus.\n* A portfolio of successful property launches or campaigns.\n\n**What we offer**\n\n* A competitive package with performance bonus.\n* Direct access to the CEO and real influence on company strategy.\n* Freedom to build and shape the marketing department.\n* Visa, health insurance and annual flight ticket per UAE labour law.\n* A growing brand with strong budgets for launches and events.\n\n**How to apply**  \nClick \"Apply now\" and upload your CV, or contact us directly:\n\n* **Email:** hr@jethorizonproperties.ae\n* **WhatsApp:** +971 54 224 0771\n\nPlease attach your portfolio, or links to campaigns, videos or social media pages you have managed.\n\nPay: AED8,000.00 - AED15,000.00 per month\n\nApplication Question(s):\n\n* Have you managed a marketing team (designers, content creators, videographers or media buyers)?\n* How many years of marketing experience do you have in UAE real estate?\n\nWork Location: In person",
-   "emails": [
-    "hr@jethorizonproperties.ae"
-   ],
-   "min_amount": 8000.0,
-   "max_amount": 15000.0,
-   "currency": "AED",
-   "interval": "monthly",
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.601595+00:00"
   },
   {
    "site": "indeed",
@@ -4704,26 +4880,6 @@
   },
   {
    "site": "linkedin",
-   "title": "Cluster Marketing Executive",
-   "company": "Fairmont Hotels & Resorts",
-   "location": "Ajman, Ajman Emirate, United Arab Emirates",
-   "country": "UAE",
-   "city": "Ajman",
-   "date_posted": "2026-12-04",
-   "job_url": "https://www.linkedin.com/jobs/view/4473914169",
-   "job_url_direct": null,
-   "description": "**Company Description**\nFairmont Ajman is a beachfront 5-star hotel situated in Ajman, just 30 minutes away from the bustling metropolis of Dubai. Combining hospitality and elegance with a deep connection to our natural surrounds, Fairmont Ajman promises exceptional cultural, leisure and dining experiences in a truly spectacular setting. Featuring 252 guest rooms and suites complete with ample space and breathtaking views of the Arabian Gulf, Fairmont Ajman presents travelers with all the comforts of home, alongside world-class service.\n  \n  \n**Job Description**\nThe Cluster Marketing Executive supports the development and execution of marketing initiatives for Fairmont Ajman and Fairmont Fujairah. The role ensures brand consistency, supports campaign execution, and coordinates marketing communications to drive awareness, engagement, and revenue across both properties, in line with Fairmont and Accor brand standards.\n  \n  \n**SUMMARY OF RESPONSIBILITIES:**\nReporting directly to the Cluster Director of Sales, the responsibilities and essential job functions include and are not limited to the following:\n  \n  \n****Marketing Execution****\n\n* Support the implementation of approved marketing plans, campaigns, and promotions for both properties\n* Coordinate marketing activities across rooms, food & beverage, spa, and events\n* Ensure timely execution of campaigns in alignment with marketing calendars\n\n****Brand & Collateral Management****\n\n* Ensure all marketing materials adhere to Fairmont and Accor brand guidelines\n* Coordinate the creation, updates, and distribution of marketing collateral (brochures, flyers, signage, menus, digital assets)\n* Liaise with external suppliers including designers, printers, photographers, and videographers\n\n****Digital & Social Media Support****\n\n* Assist in managing social media content calendars in coordination with the digital and corporate teams\n* Support content creation including captions, visuals, and campaign messaging\n* Monitor engagement and support the preparation of monthly digital performance reports\n\n****Website & Online Platforms****\n\n* Coordinate website content updates, including offers, promotions, and imagery\n* Ensure accuracy and consistency of content across digital platforms\n\n****Public Relations & Partnerships****\n\n* Support PR initiatives, media visits, influencer collaborations, and hosted experiences\n* Assist in coordinating photoshoots, familiarization trips, and press activities\n* Support the development of local partnerships and collaborations\n\n****Internal Coordination****\n\n* Liaise with operational teams to gather content and align marketing activities\n* Support internal communications related to marketing initiatives and brand activations\n\n****Reporting & Administration****\n\n* Prepare marketing reports, presentations, and post-campaign evaluations\n* Maintain marketing trackers, asset libraries, and budget follow-ups\n* Provide administrative support to the Cluster Director of Sales as required\n\n**Qualifications**\n\n* Bachelor’s degree in Marketing, Communications, Business Administration, or a related field\n* Minimum 1–2 years of experience in marketing or communications\n* Hospitality or luxury brand experience preferred\n* Exposure to multi-property or cluster roles is an advantage\n\n**Skills And Competencies**\n\n* Strong written and verbal communication skills\n* High attention to detail with strong brand awareness\n* Ability to manage multiple tasks across two properties\n* Proficient in Microsoft Office (Word, Excel, PowerPoint)\n* Basic knowledge of digital marketing and social media platforms\n* Well-organized, proactive, and able to meet deadlines\n* Ability to work effectively in a fast-paced environment\n\nAdditional Information\n  \n  \n**What is in it for you:**\n\n* Comprehensive medical coverage as per company policy.\n* Enjoy meals on duty.\n* All Heartist Card offering discounted room rates at Accor Worldwide for you, your family and friends.\n* Enjoy special discounts at our restaurants and outlets.\n* Benefit from a wide range of learning opportunities and development programs through our Academy.\n* Build your career with opportunities to grow within the hotel and explore exciting career paths across Accor’s global network.\n* Get involved in meaningful corporate social responsibility activities and contribute positively to our community and the world around us.\n\n**Our commitment to Diversity & Inclusion:**\nWe are an inclusive company, and our ambition is to attract, recruit and promote diverse talent.\n  \n  \nDiversity & Inclusion for Accor means welcoming each and everyone and respecting their differences by giving priority only to qualities and skills in extending employment and development opportunities. Our ambition is to provide meaningful employment, a warm and welcoming culture, excellent working conditions and to promote the development of all people, including those with disabilities.\n  \n  \nWhen applying, do not hesitate to let us know of any specific needs you may have so that we can take them into consideration.\n  \n  \n***Why work for Accor?***\nWe are far more than a worldwide leader. We welcome you as you are and you can find a job and brand that matches your personality. We support you to grow and learn every day, making sure that work brings purpose to your life, so that during your journey with us, you can continue to explore Accor’s limitless possibilities.\n  \n  \nBy joining Accor, every chapter of your story is yours to write and together we can imagine tomorrow's hospitality. Discover the life that awaits you at Accor, visit https://careers.accor.com/\n  \n  \nDo what you love, care for the world, dare to challenge the status quo! #BELIMITLESS",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": "entry level",
-   "company_industry": "Hospitality",
-   "seen_at": "2026-12-06T04:24:05.606034+00:00"
-  },
-  {
-   "site": "linkedin",
    "title": "Marketing Executive (Arabic Speaker)",
    "company": "MASKA",
    "location": "Dubai, Dubai, United Arab Emirates",
@@ -4821,46 +4977,6 @@
    "job_level": null,
    "company_industry": null,
    "seen_at": "2026-12-07T04:42:48.463193+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Digital Marketing Manager at Conrad Dubai",
-   "company": "Hilton",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-04",
-   "job_url": "https://www.linkedin.com/jobs/view/4482084675",
-   "job_url_direct": null,
-   "description": "**Job Description**\n**Exceptional Hospitality Starts with You**\nPicture yourself brightening someone’s day. When you join our hotels team, that’s exactly what you’ll do every time you come to work!\n  \n  \n**Digital Marketing Manager at Conrad Dubai**\n– Join our award-winning team and lead innovative digital strategies that elevate our luxury brand, strengthen online engagement, and drive direct bookings. Through compelling content, performance marketing, and seamless digital experiences, you’ll help guests discover Conrad Dubai and inspire memorable stays from the very first click – you’re spreading the light and warmth of hospitality by delivering memorable experiences that make the stay for every guest.\n  \n  \n**Responsibilities**\n**Here’s what you’ll do during a typical day as a Digital Marketing Manager at Conrad Dubai:**\n\n* Develop Digital Marketing Strategies: Create and execute strategies aligned with the hotel’s commercial objectives, brand positioning, and revenue targets.\n* Manage Paid Advertising: Plan and optimise campaigns across Google Ads, Meta, LinkedIn, and other platforms to drive awareness, engagement, bookings, and revenue.\n* Promote Hotel Experiences: Develop seasonal and always-on campaigns for Rooms, Restaurants, Brunches, Pool Experiences, Spa, Wellness, Events, E-Gift Cards, and E-Shop.\n* Optimise Campaign Performance: Manage audience targeting, remarketing, A/B testing, budgets, and conversion optimisation to maximise ROI and advertising effectiveness.\n* Manage OTA Platforms: Collaborate with Revenue Management and Commercial teams to optimise hotel listings, content accuracy, promotional offers, visibility, and bookings across third-party platforms.\n* Drive Spa and Wellness Revenue: Manage spa digital campaigns and online booking platforms to increase awareness, appointments, conversions, and repeat visits.\n* Optimise F&B Reservations: Oversee SevenRooms digital performance, enhancing reservation journeys and campaigns for restaurants, brunches, and pool experiences.\n* Generate Event Leads: Develop and optimise digital campaigns for MICE, corporate events, weddings, social celebrations, and group bookings, tracking enquiries through to confirmed business.\n* Maintain Website Excellence: Ensure hotel websites and approved digital platforms feature accurate information, compelling visuals, current offers, and seamless booking journeys.\n* Enhance WhatsApp Marketing: Drive campaign performance, improve enquiry handling, and track conversations, bookings, conversions, and attributed revenue.\n* Manage CRM and Email Marketing: Deliver targeted email campaigns, newsletters, and guest re-engagement initiatives to encourage repeat bookings and cross-selling while maintaining database accuracy and consent compliance.\n* Coordinate Social Media Content: Partner with Marketing and creative teams to align paid campaigns, organic content, photography, and promotional assets with luxury brand standards.\n* Strengthen Online Reputation: Monitor digital listings, search visibility, and guest feedback trends to maintain accurate information and a consistent luxury brand presence.\n* Analyse Digital Performance: Use Google Analytics 4, Google Tag Manager, Looker Studio, and advertising dashboards to track conversions, revenue attribution, ROAS, ROI, CPA, and CPL.\n* Deliver Performance Reports: Prepare weekly, monthly, and quarterly reports with actionable insights, budget updates, campaign results, and recommendations.\n* Collaborate Across Departments: Work closely with Marketing, Commercial, Revenue Management, Sales, F&B, Spa, and Operations teams to align campaigns with business priorities.\n* Ensure Brand and Data Compliance: Maintain Hilton brand standards and ensure digital campaigns, guest databases, and communications meet corporate policies and applicable privacy requirements.\n* Drive Digital Innovation: Identify emerging technologies, hospitality trends, competitor activity, and new opportunities to enhance digital engagement and commercial performance.\n* Champion Exceptional Guest Experiences: Ensure every digital touchpoint reflects Conrad Dubai’s luxury positioning through thoughtful communication, attention to detail, and seamless guest journeys.\n\n**Qualifications**\n**What It Takes to Make the Stay**\nAt Hilton, our core values are the driving force behind our success and shape the qualities we look for in every team member. As part of the\n**award-winning Conrad Dubai team**\n, you’ll bring these values to life through thoughtful service, attention to detail, and memorable experiences that define luxury hospitality.\n  \n  \nA passion for spreading the light and warmth of\n**Hospitality**\n. Acting with\n**Integrity**\nand always doing the right thing. Inspiring others through\n**Leadership**\n. A belief that\n**Teamwork**\ndrives the best outcomes. A sense of\n**Ownership**\nand accountability. And a focus on the\n**Now**\n, bringing urgency and discipline to every moment, knowing it can make a lasting impact.\n  \n  \n**About Us**\n**Join an Award-Winning Workplace Culture**\nAt Hilton, we don’t just deliver exceptional experiences for our guests—we build an exceptional workplace for the Team Members who make it all possible. As a global leader in hospitality, we’ve welcomed more than 3 billion guests worldwide, all while staying true to our founding vision: to fill the earth with the light and warmth of hospitality.\n  \n  \nOur award-winning culture has earned us repeated recognition on the World’s Best Workplaces list by Great Place to Work and Fortune. With our suite of world-class brands , and a company-wide commitment to providing the best stay for every guest, we’re setting new standards for the future of travel.\n  \n  \nWhether you’re starting your career or exploring something new, Hilton supports your journey every step of the way. Come for the job, stay for the career—and help us make every stay a little more magical.\n  \n  \nCurious about life at Hilton? Explore our Careers Blog to see why we’re more than a great place to stay—we’re a great place to work.\n  \n  \n**About The Team**\n**How We’ll Help You Thrive**\n**Benefits**\nAt Hilton, the hospitality we’re known for doesn’t end with our guests. We proudly invest in our Team Members’ wellbeing, supporting you through all of life’s moments. When you join Hilton, our exceptional care extends to you with unmatched perks and benefits, including\\*:\n  \n  \nIncredible travel perks – Enjoy 110 nights of deeply discounted travel, with room rates as low as $40 USD/night at our world-class hotels through our Go Hilton travel program\n  \n  \nPaid parental leave – Because family matters. We offer paid leave for eligible Team Members, including partners and adoptive parents\n  \n  \nCrisis concierge – In times of loss, our Crisis Concierge offers a single, compassionate point of contact for both practical support and emotional care\n  \n  \nMental health resources – Your wellbeing comes first. Through our Care for All hub, we provide resources to help our Team Members to care for themselves and their loved ones. In many countries, eligible Team Members receive free counseling and support through our Employee Assistance Program (EAP).\n  \n  \n\n* Benefits availability may vary depending on Team Member’s location as well as terms and conditions of employment and are subject to the terms and conditions of each specific program/plan.",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Hospitality",
-   "seen_at": "2026-12-06T04:24:05.605413+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Marketing Executive",
-   "company": "Hilton",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-04",
-   "job_url": "https://www.linkedin.com/jobs/view/4498586105",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.606125+00:00"
   },
   {
    "site": "linkedin",
@@ -5044,26 +5160,6 @@
   },
   {
    "site": "linkedin",
-   "title": "Product Marketing Manager - MongoDB",
-   "company": "Jobgether",
-   "location": "United Arab Emirates",
-   "country": "UAE",
-   "city": "United Arab Emirates",
-   "date_posted": "2026-12-04",
-   "job_url": "https://www.linkedin.com/jobs/view/4497518512",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.600790+00:00"
-  },
-  {
-   "site": "linkedin",
    "title": "Category Development Specialist",
    "company": "BanoPuratos",
    "location": "Dubai, United Arab Emirates",
@@ -5203,126 +5299,6 @@
    "job_level": "not applicable",
    "company_industry": "Hospitals and Health Care",
    "seen_at": "2026-12-07T04:42:48.468715+00:00"
-  },
-  {
-   "site": "indeed",
-   "title": "Marketing Manager at Battleworld",
-   "company": "BattleWorld",
-   "location": "Dubai, DU, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-03",
-   "job_url": "https://ae.indeed.com/viewjob?jk=e70d34ce3c85a35a",
-   "job_url_direct": null,
-   "description": "**Job Description:**  \nThe Marketing Manager will be responsible for developing, implementing, and overseeing strategic marketing initiatives to drive brand awareness, customer engagement, and overall business growth. This role requires a combination of creative thinking and data-driven decision-making. The ideal candidate will have proven experience in developing marketing strategies, managing teams, and executing successful campaigns across various channels.\n\n**Key Responsibilities:**\n\n* Develop and implement comprehensive marketing strategies to achieve business goals.\n* Lead and manage marketing campaigns across digital, social, and traditional channels.\n* Oversee content creation and ensure it aligns with the brand voice and vision.\n* Analyze marketing data and campaign performance to optimize strategies.\n* Collaborate with cross-functional teams, including sales, product, and design.\n* Manage the marketing budget and ensure efficient allocation of resources.\n* Stay up-to-date with industry trends and competitor activities to maintain a competitive edge.\n* Build and maintain strong relationships with external vendors and partners.\n\n**Qualifications:**\n\n* Proven experience in managing multi-channel marketing campaigns.\n* Strong understanding of digital marketing, SEO, social media, and email marketing.\n* Excellent leadership, communication, and project management skills.\n* Strong analytical skills and experience with marketing analytics tools.\n* Ability to think creatively and strategically while staying organized and detail-oriented.\n\nJob Type: Full-time\n\nPay: AED5,000.00 - AED7,000.00 per month\n\nWork Location: In person",
-   "emails": [],
-   "min_amount": 5000.0,
-   "max_amount": 7000.0,
-   "currency": "AED",
-   "interval": "monthly",
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.602344+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Senior Field Marketing Manager, META",
-   "company": "Recorded Future",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "country": "UAE",
-   "city": "Dubai",
-   "date_posted": "2026-12-03",
-   "job_url": "https://www.linkedin.com/jobs/view/4497198701",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.604244+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Influencer Marketing Manager",
-   "company": "Temu",
-   "location": "United Arab Emirates",
-   "country": "UAE",
-   "city": "United Arab Emirates",
-   "date_posted": "2026-12-03",
-   "job_url": "https://www.linkedin.com/jobs/view/4497104988",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.606370+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Field Marketing Manager – MEA",
-   "company": "Teradata",
-   "location": "Riyadh, Riyadh, Saudi Arabia",
-   "country": "KSA",
-   "city": "Riyadh",
-   "date_posted": "2026-12-03",
-   "job_url": "https://www.linkedin.com/jobs/view/4497324427",
-   "job_url_direct": null,
-   "description": "**Our Company**\nAt Teradata, we believe that people thrive when empowered with better information. Teradata Autonomous Knowledge Platform activates enterprise intelligence by unifying data, knowledge and business context to achieve tangible outcomes. With Teradata, organizations can provide agents with full context for impact when it matters. Our solution lets businesses connect and scale on premises, in the cloud, or through a hybrid approach. Teradata delivers real business value with AI.\n  \n  \n**What You'll Do**\nYou will be accountable for marketing’s contribution to pipeline for your region. You carry specific pipeline goals and delivering them is your priority. If it doesn't contribute directly to pipeline, we don't do it.\n  \n  \nYou will be the marketing partner that regional GTM teams turn to first. Working with sales leaders to develop the regional marketing plan, you will turn global programs into campaigns that are highly relevant to your accounts and show how Teradata can solve their problems. Your work accelerates the sales cycle, generates new pipeline from existing customers and new logos, and strengthens customer preference for Teradata’s solutions.\n  \n  \n**What You'll Bring**\nYou own the outcome, not the activity. You judge your work by pipeline created, and treat event attendance, click rates, and even MQLs as signals, not the goal. When pipeline is behind plan, you flag it early, bring options, and change course.\n  \n  \nYou are a partner to sales, not an order taker. You start with the customer’s problem, not the product, and you choose the activity that makes selling easier over the one that only fills the calendar.\n  \n  \nYou ask why we do things the way we do, and you don’t settle for “that’s how it’s always been”. You challenge colleagues, from sales leaders to marketing teammates to your own manager, when you see a better way. You do it constructively and always focused on the outcome, and you welcome being challenged back. You try something different when the usual play stops working, share what you learned, and stop what isn’t working, even when it was your idea.\n  \n  \nWhat you say will happen, happens: on time, with the follow-up planned and nobody chasing you. You give colleagues honest feedback and make the people around you better.\n  \n  \n**Not for you if:**\nyou measure success by events run or campaigns launched, you wait for a brief rather than help shape the plan, or you would rather perfect a plan than get it into market. It’s also not for you if follow-up, attribution, and reporting feel like someone else’s job.\n  \n  \n**Essential Duties And Responsibilities**\nOwn marketing pipeline for the MEA region (Middle East & Africa)\n  \n  \n\n* Forecast and track pipeline contribution against your goals, and build the programs needed to close any gap\n* Build the regional marketing plan with sales leaders leveraging global programs, localizing only where it moves pipeline and balancing existing customers with new logos\n* Build strong working relationships with sales leaders and account teams, aligning programs to account priorities and deal progression, and agreeing priorities in regular pipeline conversations\n\nTurn programs into pipeline\n  \n  \n\n* Deliver cross-channel demand generation programs end-to-end, from planning and build through to execution and follow-up – every activity is part of a journey that leads toward measurable pipeline impact\n* Execute ABM programs for named and cluster accounts, including buying committee mapping and account-level content, in platforms such as Influ2\n* Be the marketing expert regional GTM teams rely on, keeping sales leaders, account teams, and SDRs briefed on what’s coming, what it means for their accounts, and what to do next\n* Travel domestically and internationally to bring your programs to life in market, and stay close to the sales teams you support\n\nLet the data decide\n  \n  \n\n* Own reporting on full-funnel performance, pipeline, conversion, and ROI by program, account, and segment\n* Move budget and effort toward what works and away from what doesn't, managing the regional calendar and budget\n\n**Who You'll Work With**\n\n* Day to day: regional sales leaders, account teams, and SDRs, staying close on pipeline and follow-up through regular conversations\n* Regularly: your field marketing leader, EMEA field marketing colleagues and the global demand generation and field marketing team\n\n**What Makes You a Qualified Candidate (you don’t need all of these)**\n\n* Bachelor's degree\n* At least 5 years in B2B marketing (field marketing, demand generation, or ABM), ideally in enterprise software, data, analytics, or AI\n* A track record of delivering against pipeline or revenue goals that you can show in numbers\n* Working proficiency in Salesforce, including campaign and pipeline reporting\n* Hands-on ABM and demand generation experience, ideally with platforms such as Influ2 and Eloqua\n* Experience as the marketing partner to a regional sales team, with confidence influencing sales leaders\n\n**Why We Think You’ll Love Teradata**\nWe prioritize a people-first culture because we know our people are at the very heart of our success. We embrace a flexible work model because we trust our people to make decisions about how, when, and where they work. We focus on well-being because we care about our people and their ability to thrive both personally and professionally. We are an anti-racist company because our dedication to Diversity, Equity, and Inclusion is more than a statement. It is a deep commitment to doing the work to foster an equitable environment that celebrates people for all of who they are.\n  \n  \nTeradata invites all identities and backgrounds in the workplace. We work with deliberation and intent to ensure we are cultivating collaboration and inclusivity across our global organization. ​ We are proud to be an equal opportunity and affirmative action employer. We do not discriminate based upon race, color, ancestry, religion, creed, sex (including pregnancy, childbirth, breastfeeding, or related conditions), national origin, sexual orientation, age, citizenship, marital status, disability, medical condition, genetic information, gender identity or expression, military and veteran status, or any other legally protected status.",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Software Development and IT Services and IT Consulting",
-   "seen_at": "2026-12-06T04:24:05.608201+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Category Executive - Toys",
-   "company": "Snoonu",
-   "location": "Lusail, Qatar",
-   "country": "Qatar",
-   "city": "Lusail",
-   "date_posted": "2026-12-03",
-   "job_url": "https://www.linkedin.com/jobs/view/4481199542",
-   "job_url_direct": null,
-   "description": "",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": null,
-   "company_industry": null,
-   "seen_at": "2026-12-06T04:24:05.609162+00:00"
-  },
-  {
-   "site": "linkedin",
-   "title": "Marketing Manager",
-   "company": "Nord Anglia Education",
-   "location": "United Arab Emirates",
-   "country": "UAE",
-   "city": "United Arab Emirates",
-   "date_posted": "2026-12-03",
-   "job_url": "https://www.linkedin.com/jobs/view/4481376029",
-   "job_url_direct": null,
-   "description": "Job Posting Date: 20 Nov 2026\n  \n  \nLocation:\n  \n  \nAE\n  \n  \nJob ID: 10479\n  \n  \nSchool: Regional Office (Middle East)\n  \n  \nCompany: Nord Anglia Education\n  \n  \n**Location:**\nNord Anglia Education school in Dubai, UAE\n  \n  \nNord Anglia Education is building a talent pool of experienced\n**Marketing Managers**\nfor our schools in Dubai.\n  \n  \nThis is not a live vacancy. We want to connect with strong marketing professionals now, so we can contact you first when a role opens at one of our Dubai schools. If you register your interest, we will keep your CV on file and be in touch when a suitable opportunity comes up.\n  \n  \n**The Role**\nWhen a role opens, you would join one of our schools as a\n**Marketing Manager**\n, where your focus will be:\n  \n  \n\n* Developing the school marketing plan and budget, in line with regional priorities\n* Planning and delivering campaigns that grow enquiries and enrolments\n* Using data, market research and competitor insight to measure results and spot opportunities\n* Creating high-quality marketing materials across print and digital channels\n* Applying the Nord Anglia and school brand consistently across all touchpoints\n* Working closely with admissions, communications and digital colleagues, and the regional Marketing, Admissions and Communications (MAC) team\n* Managing agencies and freelance suppliers\n* Leading, managing and developing a team of four Marketing Executives and Officers\n\n**The Successful Candidate Will Possess**\n\n* Experience in marketing, brand or communications, ideally in a premium or education setting\n* A track record of planning and running successful multi-channel campaigns\n* Experience leading and developing a marketing team\n* Strong project management skills and the ability to manage several deadlines at once\n* A good eye for creative and design, with strong attention to detail\n* Confidence using data to measure and report on results\n* Knowledge of the UAE market (desirable)\n* Working knowledge of Adobe Creative Suite – Photoshop, Illustrator, InDesign (desirable)\n\n**About Us**\n**Please see full job description here**\nNord Anglia Education is the world’s leading international schools organisation. Our 80+ international schools are located in the Americas, Europe, China, Southeast Asia and the Middle East. Together, they educate more than 80,000 students from kindergarten through to the end of secondary education. We are driven by one unifying philosophy: we are ambitious for our students, our people and our family of schools.\n  \n  \nOur exclusive collaborations with prestigious institutions such as UNICEF, Massachusetts Institute of Technology (MIT), IMG Academy and the world-leading performing arts school Juilliard mean we’re at the forefront of educational thinking, while creating life-changing experiences for students.\n  \n  \nBy joining Nord Anglia Education you will become part of a committed and innovative team. As a member of the world’s leading premium schools group you will be joining an active network of like-minded people across the world.\n  \n  \n**To Apply**\nOn-line applications need to be directly through the Nord Anglia Education careers page and should include a CV.\n  \n  \nAt Nord Anglia Education, we are an equal opportunities employer dedicated to creating a diverse and inclusive workforce. In our schools and offices around the world, we treat all colleagues fairly based on their skills and qualifications, without discrimination.\n  \n  \nWe value individuals from all backgrounds, including those with different abilities and neurodivergent conditions, as well as those who identify with various protected characteristics.\n  \n  \nNord Anglia Education is committed to ensuring the highest possible safeguarding standards in our schools and we expect every employee to share this commitment.",
-   "emails": [],
-   "min_amount": null,
-   "max_amount": null,
-   "currency": null,
-   "interval": null,
-   "job_level": "mid-senior level",
-   "company_industry": "Education Management",
-   "seen_at": "2026-12-06T04:24:05.600940+00:00"
   }
  ]
 }
